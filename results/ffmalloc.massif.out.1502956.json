@@ -1,0 +1,3164 @@
+{
+  "snapshots": [
+    {
+      "id": 0,
+      "time": 16384,
+      "mem_heap": 16384,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 1,
+      "time": 753664,
+      "mem_heap": 720896,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 2,
+      "time": 1523712,
+      "mem_heap": 1359872,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 3,
+      "time": 2588672,
+      "mem_heap": 2293760,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 4,
+      "time": 3440640,
+      "mem_heap": 3014656,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 5,
+      "time": 5455872,
+      "mem_heap": 5029888,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 6,
+      "time": 7405568,
+      "mem_heap": 6979584,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 7,
+      "time": 8699904,
+      "mem_heap": 8142848,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 8,
+      "time": 9191424,
+      "mem_heap": 8601600,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 9,
+      "time": 1082982400,
+      "mem_heap": 1082294272,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 10,
+      "time": 1087176704,
+      "mem_heap": 1086488576,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 11,
+      "time": 1091371008,
+      "mem_heap": 1090682880,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 12,
+      "time": 1095565312,
+      "mem_heap": 1094877184,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 13,
+      "time": 1099759616,
+      "mem_heap": 1099071488,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 14,
+      "time": 1103953920,
+      "mem_heap": 1103265792,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 15,
+      "time": 1108148224,
+      "mem_heap": 1107460096,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 16,
+      "time": 1112342528,
+      "mem_heap": 1111654400,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 17,
+      "time": 1116536832,
+      "mem_heap": 1115848704,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": {
+        "nbytes": 1115848704,
+        "children": [
+          {
+            "nbytes": 1107296256,
+            "children": [
+              {
+                "nbytes": 1107296256,
+                "children": [
+                  {
+                    "nbytes": 1073741824,
+                    "children": [
+                      {
+                        "nbytes": 1073741824,
+                        "children": [
+                          {
+                            "nbytes": 1073741824,
+                            "children": [
+                              {
+                                "nbytes": 1073741824,
+                                "children": [
+                                  {
+                                    "nbytes": 1073741824,
+                                    "children": [
+                                      {
+                                        "nbytes": 1073741824,
+                                        "children": [
+                                          {
+                                            "nbytes": 1073741824,
+                                            "children": [
+                                              {
+                                                "nbytes": 1073741824,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 1073741824,
+                                                    "children": [],
+                                                    "details": {
+                                                      "address": "0x402AA77",
+                                                      "function": "(below main)",
+                                                      "file": "dl-start.S",
+                                                      "line": 46
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x4014103",
+                                                  "function": "_dl_init",
+                                                  "file": "dl-init.c",
+                                                  "line": 121
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x4013FEB",
+                                              "function": "call_init",
+                                              "file": "dl-init.c",
+                                              "line": 26
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4013FEB",
+                                          "function": "call_init",
+                                          "file": "dl-init.c",
+                                          "line": 74
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x49112C3",
+                                      "function": "initialize_env",
+                                      "file": "env.c",
+                                      "line": 2218
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x492753B",
+                                  "function": "gomp_init_num_threads",
+                                  "file": "proc.c",
+                                  "line": 91
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x4912857",
+                              "function": "gomp_malloc",
+                              "file": "alloc.c",
+                              "line": 38
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x48C25D3",
+                          "function": "malloc",
+                          "file": "ffmalloc.c",
+                          "line": 2335
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x48C19A3",
+                      "function": "initialize",
+                      "file": "ffmalloc.c",
+                      "line": 1482
+                    }
+                  },
+                  {
+                    "nbytes": 29360128,
+                    "children": [
+                      {
+                        "nbytes": 29360128,
+                        "children": [
+                          {
+                            "nbytes": 29360128,
+                            "children": [
+                              {
+                                "nbytes": 29360128,
+                                "children": [
+                                  {
+                                    "nbytes": 29360128,
+                                    "children": [
+                                      {
+                                        "nbytes": 29360128,
+                                        "children": [
+                                          {
+                                            "nbytes": 29360128,
+                                            "children": [
+                                              {
+                                                "nbytes": 29360128,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 29360128,
+                                                    "children": [
+                                                      {
+                                                        "nbytes": 29360128,
+                                                        "children": [
+                                                          {
+                                                            "nbytes": 29360128,
+                                                            "children": [
+                                                              {
+                                                                "nbytes": 29360128,
+                                                                "children": [],
+                                                                "details": {
+                                                                  "address": "0x402AA77",
+                                                                  "function": "(below main)",
+                                                                  "file": "dl-start.S",
+                                                                  "line": 46
+                                                                }
+                                                              }
+                                                            ],
+                                                            "details": {
+                                                              "address": "0x4014103",
+                                                              "function": "_dl_init",
+                                                              "file": "dl-init.c",
+                                                              "line": 121
+                                                            }
+                                                          }
+                                                        ],
+                                                        "details": {
+                                                          "address": "0x4013FEB",
+                                                          "function": "call_init",
+                                                          "file": "dl-init.c",
+                                                          "line": 26
+                                                        }
+                                                      }
+                                                    ],
+                                                    "details": {
+                                                      "address": "0x4013FEB",
+                                                      "function": "call_init",
+                                                      "file": "dl-init.c",
+                                                      "line": 74
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x49112C3",
+                                                  "function": "initialize_env",
+                                                  "file": "env.c",
+                                                  "line": 2218
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x492753B",
+                                              "function": "gomp_init_num_threads",
+                                              "file": "proc.c",
+                                              "line": 91
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4912857",
+                                          "function": "gomp_malloc",
+                                          "file": "alloc.c",
+                                          "line": 38
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x48C25D3",
+                                      "function": "malloc",
+                                      "file": "ffmalloc.c",
+                                      "line": 2335
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x48C19D3",
+                                  "function": "initialize",
+                                  "file": "ffmalloc.c",
+                                  "line": 1505
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x48C14E3",
+                              "function": "create_arena",
+                              "file": "ffmalloc.c",
+                              "line": 1258
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x48C14E3",
+                          "function": "create_largepagepool",
+                          "file": "ffmalloc.c",
+                          "line": 1324
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x48C14E3",
+                      "function": "os_alloc_highwater",
+                      "file": "ffmalloc.c",
+                      "line": 685
+                    }
+                  },
+                  {
+                    "nbytes": 4194304,
+                    "children": [],
+                    "details": null
+                  }
+                ],
+                "details": {
+                  "address": "0x4A7E048",
+                  "function": "mmap",
+                  "file": "mmap64.c",
+                  "line": 46
+                }
+              }
+            ],
+            "details": {
+              "address": "0x4A7E048",
+              "function": "__mmap64",
+              "file": "mmap64.c",
+              "line": 58
+            }
+          },
+          {
+            "nbytes": 8552448,
+            "children": [],
+            "details": null
+          }
+        ],
+        "details": null
+      }
+    },
+    {
+      "id": 18,
+      "time": 1120731136,
+      "mem_heap": 1120043008,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 19,
+      "time": 2194472960,
+      "mem_heap": 2193784832,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 20,
+      "time": 2198667264,
+      "mem_heap": 2197979136,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 21,
+      "time": 2202861568,
+      "mem_heap": 2202173440,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 22,
+      "time": 2207055872,
+      "mem_heap": 2206367744,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 23,
+      "time": 2211250176,
+      "mem_heap": 2210562048,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 24,
+      "time": 2215444480,
+      "mem_heap": 2214756352,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 25,
+      "time": 2219638784,
+      "mem_heap": 2218950656,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 26,
+      "time": 2223833088,
+      "mem_heap": 2223144960,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 27,
+      "time": 2228027392,
+      "mem_heap": 2227339264,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": {
+        "nbytes": 2227339264,
+        "children": [
+          {
+            "nbytes": 2218786816,
+            "children": [
+              {
+                "nbytes": 2218786816,
+                "children": [
+                  {
+                    "nbytes": 2147483648,
+                    "children": [
+                      {
+                        "nbytes": 1073741824,
+                        "children": [
+                          {
+                            "nbytes": 1073741824,
+                            "children": [
+                              {
+                                "nbytes": 1073741824,
+                                "children": [
+                                  {
+                                    "nbytes": 1073741824,
+                                    "children": [],
+                                    "details": {
+                                      "address": "0x402AA77",
+                                      "function": "(below main)",
+                                      "file": "dl-start.S",
+                                      "line": 46
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x4014103",
+                                  "function": "_dl_init",
+                                  "file": "dl-init.c",
+                                  "line": 121
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x4013FEB",
+                              "function": "call_init",
+                              "file": "dl-init.c",
+                              "line": 26
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x4013FEB",
+                          "function": "call_init",
+                          "file": "dl-init.c",
+                          "line": 74
+                        }
+                      },
+                      {
+                        "nbytes": 1073741824,
+                        "children": [
+                          {
+                            "nbytes": 1073741824,
+                            "children": [
+                              {
+                                "nbytes": 1073741824,
+                                "children": [
+                                  {
+                                    "nbytes": 1073741824,
+                                    "children": [
+                                      {
+                                        "nbytes": 1073741824,
+                                        "children": [
+                                          {
+                                            "nbytes": 1073741824,
+                                            "children": [
+                                              {
+                                                "nbytes": 1073741824,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 1073741824,
+                                                    "children": [],
+                                                    "details": {
+                                                      "address": "0x402AA77",
+                                                      "function": "(below main)",
+                                                      "file": "dl-start.S",
+                                                      "line": 46
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x4014103",
+                                                  "function": "_dl_init",
+                                                  "file": "dl-init.c",
+                                                  "line": 121
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x4013FEB",
+                                              "function": "call_init",
+                                              "file": "dl-init.c",
+                                              "line": 26
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4013FEB",
+                                          "function": "call_init",
+                                          "file": "dl-init.c",
+                                          "line": 74
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x49112C3",
+                                      "function": "initialize_env",
+                                      "file": "env.c",
+                                      "line": 2218
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x492753B",
+                                  "function": "gomp_init_num_threads",
+                                  "file": "proc.c",
+                                  "line": 91
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x4912857",
+                              "function": "gomp_malloc",
+                              "file": "alloc.c",
+                              "line": 38
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x48C25D3",
+                          "function": "malloc",
+                          "file": "ffmalloc.c",
+                          "line": 2335
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x48C19A3",
+                      "function": "initialize",
+                      "file": "ffmalloc.c",
+                      "line": 1482
+                    }
+                  },
+                  {
+                    "nbytes": 62914560,
+                    "children": [
+                      {
+                        "nbytes": 62914560,
+                        "children": [
+                          {
+                            "nbytes": 62914560,
+                            "children": [
+                              {
+                                "nbytes": 62914560,
+                                "children": [
+                                  {
+                                    "nbytes": 33554432,
+                                    "children": [
+                                      {
+                                        "nbytes": 33554432,
+                                        "children": [
+                                          {
+                                            "nbytes": 33554432,
+                                            "children": [
+                                              {
+                                                "nbytes": 33554432,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 33554432,
+                                                    "children": [
+                                                      {
+                                                        "nbytes": 33554432,
+                                                        "children": [
+                                                          {
+                                                            "nbytes": 33554432,
+                                                            "children": [
+                                                              {
+                                                                "nbytes": 33554432,
+                                                                "children": [],
+                                                                "details": {
+                                                                  "address": "0x402AA77",
+                                                                  "function": "(below main)",
+                                                                  "file": "dl-start.S",
+                                                                  "line": 46
+                                                                }
+                                                              }
+                                                            ],
+                                                            "details": {
+                                                              "address": "0x4014103",
+                                                              "function": "_dl_init",
+                                                              "file": "dl-init.c",
+                                                              "line": 121
+                                                            }
+                                                          }
+                                                        ],
+                                                        "details": {
+                                                          "address": "0x4013FEB",
+                                                          "function": "call_init",
+                                                          "file": "dl-init.c",
+                                                          "line": 26
+                                                        }
+                                                      }
+                                                    ],
+                                                    "details": {
+                                                      "address": "0x4013FEB",
+                                                      "function": "call_init",
+                                                      "file": "dl-init.c",
+                                                      "line": 74
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x49112C3",
+                                                  "function": "initialize_env",
+                                                  "file": "env.c",
+                                                  "line": 2218
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x492753B",
+                                              "function": "gomp_init_num_threads",
+                                              "file": "proc.c",
+                                              "line": 91
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4912857",
+                                          "function": "gomp_malloc",
+                                          "file": "alloc.c",
+                                          "line": 38
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x48C25D3",
+                                      "function": "malloc",
+                                      "file": "ffmalloc.c",
+                                      "line": 2335
+                                    }
+                                  },
+                                  {
+                                    "nbytes": 29360128,
+                                    "children": [
+                                      {
+                                        "nbytes": 29360128,
+                                        "children": [
+                                          {
+                                            "nbytes": 29360128,
+                                            "children": [
+                                              {
+                                                "nbytes": 29360128,
+                                                "children": [],
+                                                "details": {
+                                                  "address": "0x402AA77",
+                                                  "function": "(below main)",
+                                                  "file": "dl-start.S",
+                                                  "line": 46
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x4014103",
+                                              "function": "_dl_init",
+                                              "file": "dl-init.c",
+                                              "line": 121
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4013FEB",
+                                          "function": "call_init",
+                                          "file": "dl-init.c",
+                                          "line": 26
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x4013FEB",
+                                      "function": "call_init",
+                                      "file": "dl-init.c",
+                                      "line": 74
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x48C19D3",
+                                  "function": "initialize",
+                                  "file": "ffmalloc.c",
+                                  "line": 1505
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x48C14E3",
+                              "function": "create_arena",
+                              "file": "ffmalloc.c",
+                              "line": 1258
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x48C14E3",
+                          "function": "create_largepagepool",
+                          "file": "ffmalloc.c",
+                          "line": 1324
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x48C14E3",
+                      "function": "os_alloc_highwater",
+                      "file": "ffmalloc.c",
+                      "line": 685
+                    }
+                  },
+                  {
+                    "nbytes": 8388608,
+                    "children": [],
+                    "details": null
+                  }
+                ],
+                "details": {
+                  "address": "0x4A7E048",
+                  "function": "mmap",
+                  "file": "mmap64.c",
+                  "line": 46
+                }
+              }
+            ],
+            "details": {
+              "address": "0x4A7E048",
+              "function": "__mmap64",
+              "file": "mmap64.c",
+              "line": 58
+            }
+          },
+          {
+            "nbytes": 8552448,
+            "children": [],
+            "details": null
+          }
+        ],
+        "details": null
+      }
+    },
+    {
+      "id": 28,
+      "time": 2232221696,
+      "mem_heap": 2231533568,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 29,
+      "time": 2236416000,
+      "mem_heap": 2235727872,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 30,
+      "time": 2236432384,
+      "mem_heap": 2235711488,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 31,
+      "time": 2246901760,
+      "mem_heap": 2242019328,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 32,
+      "time": 2246918144,
+      "mem_heap": 2242002944,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 33,
+      "time": 2267873280,
+      "mem_heap": 2254602240,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 34,
+      "time": 2267889664,
+      "mem_heap": 2254585856,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 35,
+      "time": 2309816320,
+      "mem_heap": 2279768064,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 36,
+      "time": 2309832704,
+      "mem_heap": 2279751680,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 37,
+      "time": 2393702400,
+      "mem_heap": 2330099712,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 38,
+      "time": 2393718784,
+      "mem_heap": 2330083328,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 39,
+      "time": 2561474560,
+      "mem_heap": 2430763008,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 40,
+      "time": 2561474560,
+      "mem_heap": 2430763008,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": {
+        "nbytes": 2430763008,
+        "children": [
+          {
+            "nbytes": 2422210560,
+            "children": [
+              {
+                "nbytes": 2422210560,
+                "children": [
+                  {
+                    "nbytes": 2147483648,
+                    "children": [
+                      {
+                        "nbytes": 1073741824,
+                        "children": [
+                          {
+                            "nbytes": 1073741824,
+                            "children": [
+                              {
+                                "nbytes": 1073741824,
+                                "children": [
+                                  {
+                                    "nbytes": 1073741824,
+                                    "children": [],
+                                    "details": {
+                                      "address": "0x402AA77",
+                                      "function": "(below main)",
+                                      "file": "dl-start.S",
+                                      "line": 46
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x4014103",
+                                  "function": "_dl_init",
+                                  "file": "dl-init.c",
+                                  "line": 121
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x4013FEB",
+                              "function": "call_init",
+                              "file": "dl-init.c",
+                              "line": 26
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x4013FEB",
+                          "function": "call_init",
+                          "file": "dl-init.c",
+                          "line": 74
+                        }
+                      },
+                      {
+                        "nbytes": 1073741824,
+                        "children": [
+                          {
+                            "nbytes": 1073741824,
+                            "children": [
+                              {
+                                "nbytes": 1073741824,
+                                "children": [
+                                  {
+                                    "nbytes": 1073741824,
+                                    "children": [
+                                      {
+                                        "nbytes": 1073741824,
+                                        "children": [
+                                          {
+                                            "nbytes": 1073741824,
+                                            "children": [
+                                              {
+                                                "nbytes": 1073741824,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 1073741824,
+                                                    "children": [],
+                                                    "details": {
+                                                      "address": "0x402AA77",
+                                                      "function": "(below main)",
+                                                      "file": "dl-start.S",
+                                                      "line": 46
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x4014103",
+                                                  "function": "_dl_init",
+                                                  "file": "dl-init.c",
+                                                  "line": 121
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x4013FEB",
+                                              "function": "call_init",
+                                              "file": "dl-init.c",
+                                              "line": 26
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4013FEB",
+                                          "function": "call_init",
+                                          "file": "dl-init.c",
+                                          "line": 74
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x49112C3",
+                                      "function": "initialize_env",
+                                      "file": "env.c",
+                                      "line": 2218
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x492753B",
+                                  "function": "gomp_init_num_threads",
+                                  "file": "proc.c",
+                                  "line": 91
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x4912857",
+                              "function": "gomp_malloc",
+                              "file": "alloc.c",
+                              "line": 38
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x48C25D3",
+                          "function": "malloc",
+                          "file": "ffmalloc.c",
+                          "line": 2335
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x48C19A3",
+                      "function": "initialize",
+                      "file": "ffmalloc.c",
+                      "line": 1482
+                    }
+                  },
+                  {
+                    "nbytes": 201326592,
+                    "children": [
+                      {
+                        "nbytes": 201326592,
+                        "children": [
+                          {
+                            "nbytes": 201326592,
+                            "children": [
+                              {
+                                "nbytes": 201326592,
+                                "children": [
+                                  {
+                                    "nbytes": 201326592,
+                                    "children": [
+                                      {
+                                        "nbytes": 201326592,
+                                        "children": [],
+                                        "details": {
+                                          "address": "0x410233",
+                                          "function": "main",
+                                          "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                          "line": null
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x48C2CBB",
+                                      "function": "realloc",
+                                      "file": "ffmalloc.c",
+                                      "line": 2488
+                                    }
+                                  },
+                                  {
+                                    "nbytes": 0,
+                                    "children": [],
+                                    "details": null
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x48C25DF",
+                                  "function": "malloc",
+                                  "file": "ffmalloc.c",
+                                  "line": 2374
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x48C0F5B",
+                              "function": "ffmalloc_jumbo",
+                              "file": "ffmalloc.c",
+                              "line": 1974
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x48C0F5B",
+                          "function": "create_jumbopool",
+                          "file": "ffmalloc.c",
+                          "line": 1372
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x48C0F5B",
+                      "function": "os_alloc_highwater",
+                      "file": "ffmalloc.c",
+                      "line": 685
+                    }
+                  },
+                  {
+                    "nbytes": 65011712,
+                    "children": [
+                      {
+                        "nbytes": 65011712,
+                        "children": [
+                          {
+                            "nbytes": 65011712,
+                            "children": [
+                              {
+                                "nbytes": 65011712,
+                                "children": [
+                                  {
+                                    "nbytes": 33554432,
+                                    "children": [
+                                      {
+                                        "nbytes": 33554432,
+                                        "children": [
+                                          {
+                                            "nbytes": 33554432,
+                                            "children": [
+                                              {
+                                                "nbytes": 33554432,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 33554432,
+                                                    "children": [
+                                                      {
+                                                        "nbytes": 33554432,
+                                                        "children": [
+                                                          {
+                                                            "nbytes": 33554432,
+                                                            "children": [
+                                                              {
+                                                                "nbytes": 33554432,
+                                                                "children": [],
+                                                                "details": {
+                                                                  "address": "0x402AA77",
+                                                                  "function": "(below main)",
+                                                                  "file": "dl-start.S",
+                                                                  "line": 46
+                                                                }
+                                                              }
+                                                            ],
+                                                            "details": {
+                                                              "address": "0x4014103",
+                                                              "function": "_dl_init",
+                                                              "file": "dl-init.c",
+                                                              "line": 121
+                                                            }
+                                                          }
+                                                        ],
+                                                        "details": {
+                                                          "address": "0x4013FEB",
+                                                          "function": "call_init",
+                                                          "file": "dl-init.c",
+                                                          "line": 26
+                                                        }
+                                                      }
+                                                    ],
+                                                    "details": {
+                                                      "address": "0x4013FEB",
+                                                      "function": "call_init",
+                                                      "file": "dl-init.c",
+                                                      "line": 74
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x49112C3",
+                                                  "function": "initialize_env",
+                                                  "file": "env.c",
+                                                  "line": 2218
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x492753B",
+                                              "function": "gomp_init_num_threads",
+                                              "file": "proc.c",
+                                              "line": 91
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4912857",
+                                          "function": "gomp_malloc",
+                                          "file": "alloc.c",
+                                          "line": 38
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x48C25D3",
+                                      "function": "malloc",
+                                      "file": "ffmalloc.c",
+                                      "line": 2335
+                                    }
+                                  },
+                                  {
+                                    "nbytes": 31457280,
+                                    "children": [
+                                      {
+                                        "nbytes": 31457280,
+                                        "children": [
+                                          {
+                                            "nbytes": 31457280,
+                                            "children": [
+                                              {
+                                                "nbytes": 31457280,
+                                                "children": [],
+                                                "details": {
+                                                  "address": "0x402AA77",
+                                                  "function": "(below main)",
+                                                  "file": "dl-start.S",
+                                                  "line": 46
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x4014103",
+                                              "function": "_dl_init",
+                                              "file": "dl-init.c",
+                                              "line": 121
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4013FEB",
+                                          "function": "call_init",
+                                          "file": "dl-init.c",
+                                          "line": 26
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x4013FEB",
+                                      "function": "call_init",
+                                      "file": "dl-init.c",
+                                      "line": 74
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x48C19D3",
+                                  "function": "initialize",
+                                  "file": "ffmalloc.c",
+                                  "line": 1505
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x48C14E3",
+                              "function": "create_arena",
+                              "file": "ffmalloc.c",
+                              "line": 1258
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x48C14E3",
+                          "function": "create_largepagepool",
+                          "file": "ffmalloc.c",
+                          "line": 1324
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x48C14E3",
+                      "function": "os_alloc_highwater",
+                      "file": "ffmalloc.c",
+                      "line": 685
+                    }
+                  },
+                  {
+                    "nbytes": 8388608,
+                    "children": [],
+                    "details": null
+                  }
+                ],
+                "details": {
+                  "address": "0x4A7E048",
+                  "function": "mmap",
+                  "file": "mmap64.c",
+                  "line": 46
+                }
+              }
+            ],
+            "details": {
+              "address": "0x4A7E048",
+              "function": "__mmap64",
+              "file": "mmap64.c",
+              "line": 58
+            }
+          },
+          {
+            "nbytes": 8552448,
+            "children": [],
+            "details": null
+          }
+        ],
+        "details": null
+      }
+    },
+    {
+      "id": 41,
+      "time": 2561490944,
+      "mem_heap": 2430746624,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 42,
+      "time": 2637037568,
+      "mem_heap": 2372108288,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 43,
+      "time": 2645491712,
+      "mem_heap": 2380562432,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 44,
+      "time": 2653945856,
+      "mem_heap": 2389016576,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 45,
+      "time": 2662400000,
+      "mem_heap": 2397470720,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 46,
+      "time": 2670854144,
+      "mem_heap": 2405924864,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 47,
+      "time": 2679308288,
+      "mem_heap": 2414379008,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 48,
+      "time": 2687762432,
+      "mem_heap": 2422833152,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 49,
+      "time": 2687893504,
+      "mem_heap": 2422702080,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 50,
+      "time": 2688057344,
+      "mem_heap": 2422538240,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 51,
+      "time": 2688122880,
+      "mem_heap": 2422472704,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 52,
+      "time": 2688385024,
+      "mem_heap": 2422210560,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 53,
+      "time": 2688516096,
+      "mem_heap": 2422079488,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 54,
+      "time": 2689040384,
+      "mem_heap": 2421555200,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 55,
+      "time": 2689302528,
+      "mem_heap": 2421293056,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 56,
+      "time": 2693496832,
+      "mem_heap": 2425487360,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 57,
+      "time": 2693513216,
+      "mem_heap": 2425470976,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 58,
+      "time": 2694561792,
+      "mem_heap": 2424422400,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": {
+        "nbytes": 2424422400,
+        "children": [
+          {
+            "nbytes": 2415869952,
+            "children": [
+              {
+                "nbytes": 2415869952,
+                "children": [
+                  {
+                    "nbytes": 2147483648,
+                    "children": [
+                      {
+                        "nbytes": 1073741824,
+                        "children": [
+                          {
+                            "nbytes": 1073741824,
+                            "children": [
+                              {
+                                "nbytes": 1073741824,
+                                "children": [
+                                  {
+                                    "nbytes": 1073741824,
+                                    "children": [],
+                                    "details": {
+                                      "address": "0x402AA77",
+                                      "function": "(below main)",
+                                      "file": "dl-start.S",
+                                      "line": 46
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x4014103",
+                                  "function": "_dl_init",
+                                  "file": "dl-init.c",
+                                  "line": 121
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x4013FEB",
+                              "function": "call_init",
+                              "file": "dl-init.c",
+                              "line": 26
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x4013FEB",
+                          "function": "call_init",
+                          "file": "dl-init.c",
+                          "line": 74
+                        }
+                      },
+                      {
+                        "nbytes": 1073741824,
+                        "children": [
+                          {
+                            "nbytes": 1073741824,
+                            "children": [
+                              {
+                                "nbytes": 1073741824,
+                                "children": [
+                                  {
+                                    "nbytes": 1073741824,
+                                    "children": [
+                                      {
+                                        "nbytes": 1073741824,
+                                        "children": [
+                                          {
+                                            "nbytes": 1073741824,
+                                            "children": [
+                                              {
+                                                "nbytes": 1073741824,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 1073741824,
+                                                    "children": [],
+                                                    "details": {
+                                                      "address": "0x402AA77",
+                                                      "function": "(below main)",
+                                                      "file": "dl-start.S",
+                                                      "line": 46
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x4014103",
+                                                  "function": "_dl_init",
+                                                  "file": "dl-init.c",
+                                                  "line": 121
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x4013FEB",
+                                              "function": "call_init",
+                                              "file": "dl-init.c",
+                                              "line": 26
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4013FEB",
+                                          "function": "call_init",
+                                          "file": "dl-init.c",
+                                          "line": 74
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x49112C3",
+                                      "function": "initialize_env",
+                                      "file": "env.c",
+                                      "line": 2218
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x492753B",
+                                  "function": "gomp_init_num_threads",
+                                  "file": "proc.c",
+                                  "line": 91
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x4912857",
+                              "function": "gomp_malloc",
+                              "file": "alloc.c",
+                              "line": 38
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x48C25D3",
+                          "function": "malloc",
+                          "file": "ffmalloc.c",
+                          "line": 2335
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x48C19A3",
+                      "function": "initialize",
+                      "file": "ffmalloc.c",
+                      "line": 1482
+                    }
+                  },
+                  {
+                    "nbytes": 134217728,
+                    "children": [
+                      {
+                        "nbytes": 134217728,
+                        "children": [
+                          {
+                            "nbytes": 134217728,
+                            "children": [
+                              {
+                                "nbytes": 134217728,
+                                "children": [
+                                  {
+                                    "nbytes": 134217728,
+                                    "children": [
+                                      {
+                                        "nbytes": 134217728,
+                                        "children": [],
+                                        "details": {
+                                          "address": "0x410233",
+                                          "function": "main",
+                                          "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                          "line": null
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x48C2CBB",
+                                      "function": "realloc",
+                                      "file": "ffmalloc.c",
+                                      "line": 2488
+                                    }
+                                  },
+                                  {
+                                    "nbytes": 0,
+                                    "children": [],
+                                    "details": null
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x48C25DF",
+                                  "function": "malloc",
+                                  "file": "ffmalloc.c",
+                                  "line": 2374
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x48C0F5B",
+                              "function": "ffmalloc_jumbo",
+                              "file": "ffmalloc.c",
+                              "line": 1974
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x48C0F5B",
+                          "function": "create_jumbopool",
+                          "file": "ffmalloc.c",
+                          "line": 1372
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x48C0F5B",
+                      "function": "os_alloc_highwater",
+                      "file": "ffmalloc.c",
+                      "line": 685
+                    }
+                  },
+                  {
+                    "nbytes": 62406656,
+                    "children": [
+                      {
+                        "nbytes": 62406656,
+                        "children": [
+                          {
+                            "nbytes": 62406656,
+                            "children": [
+                              {
+                                "nbytes": 62406656,
+                                "children": [
+                                  {
+                                    "nbytes": 33554432,
+                                    "children": [
+                                      {
+                                        "nbytes": 33554432,
+                                        "children": [
+                                          {
+                                            "nbytes": 33554432,
+                                            "children": [
+                                              {
+                                                "nbytes": 33554432,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 33554432,
+                                                    "children": [
+                                                      {
+                                                        "nbytes": 33554432,
+                                                        "children": [
+                                                          {
+                                                            "nbytes": 33554432,
+                                                            "children": [
+                                                              {
+                                                                "nbytes": 33554432,
+                                                                "children": [],
+                                                                "details": {
+                                                                  "address": "0x402AA77",
+                                                                  "function": "(below main)",
+                                                                  "file": "dl-start.S",
+                                                                  "line": 46
+                                                                }
+                                                              }
+                                                            ],
+                                                            "details": {
+                                                              "address": "0x4014103",
+                                                              "function": "_dl_init",
+                                                              "file": "dl-init.c",
+                                                              "line": 121
+                                                            }
+                                                          }
+                                                        ],
+                                                        "details": {
+                                                          "address": "0x4013FEB",
+                                                          "function": "call_init",
+                                                          "file": "dl-init.c",
+                                                          "line": 26
+                                                        }
+                                                      }
+                                                    ],
+                                                    "details": {
+                                                      "address": "0x4013FEB",
+                                                      "function": "call_init",
+                                                      "file": "dl-init.c",
+                                                      "line": 74
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x49112C3",
+                                                  "function": "initialize_env",
+                                                  "file": "env.c",
+                                                  "line": 2218
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x492753B",
+                                              "function": "gomp_init_num_threads",
+                                              "file": "proc.c",
+                                              "line": 91
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4912857",
+                                          "function": "gomp_malloc",
+                                          "file": "alloc.c",
+                                          "line": 38
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x48C25D3",
+                                      "function": "malloc",
+                                      "file": "ffmalloc.c",
+                                      "line": 2335
+                                    }
+                                  },
+                                  {
+                                    "nbytes": 28852224,
+                                    "children": [
+                                      {
+                                        "nbytes": 28852224,
+                                        "children": [
+                                          {
+                                            "nbytes": 28852224,
+                                            "children": [
+                                              {
+                                                "nbytes": 28852224,
+                                                "children": [],
+                                                "details": {
+                                                  "address": "0x402AA77",
+                                                  "function": "(below main)",
+                                                  "file": "dl-start.S",
+                                                  "line": 46
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x4014103",
+                                              "function": "_dl_init",
+                                              "file": "dl-init.c",
+                                              "line": 121
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4013FEB",
+                                          "function": "call_init",
+                                          "file": "dl-init.c",
+                                          "line": 26
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x4013FEB",
+                                      "function": "call_init",
+                                      "file": "dl-init.c",
+                                      "line": 74
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x48C19D3",
+                                  "function": "initialize",
+                                  "file": "ffmalloc.c",
+                                  "line": 1505
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x48C14E3",
+                              "function": "create_arena",
+                              "file": "ffmalloc.c",
+                              "line": 1258
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x48C14E3",
+                          "function": "create_largepagepool",
+                          "file": "ffmalloc.c",
+                          "line": 1324
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x48C14E3",
+                      "function": "os_alloc_highwater",
+                      "file": "ffmalloc.c",
+                      "line": 685
+                    }
+                  },
+                  {
+                    "nbytes": 59179008,
+                    "children": [
+                      {
+                        "nbytes": 59179008,
+                        "children": [
+                          {
+                            "nbytes": 59179008,
+                            "children": [
+                              {
+                                "nbytes": 59179008,
+                                "children": [
+                                  {
+                                    "nbytes": 59179008,
+                                    "children": [],
+                                    "details": {
+                                      "address": "0x410287",
+                                      "function": "main",
+                                      "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                      "line": null
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x491D393",
+                                  "function": "GOMP_parallel_sections",
+                                  "file": "sections.c",
+                                  "line": 237
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x492525B",
+                              "function": "gomp_team_start",
+                              "file": "team.c",
+                              "line": 859
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x4A17F57",
+                          "function": "pthread_create@@GLIBC_2.34",
+                          "file": "pthread_create.c",
+                          "line": 660
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x4A17F57",
+                      "function": "allocate_stack",
+                      "file": "allocatestack.c",
+                      "line": 368
+                    }
+                  },
+                  {
+                    "nbytes": 12582912,
+                    "children": [],
+                    "details": null
+                  }
+                ],
+                "details": {
+                  "address": "0x4A7E048",
+                  "function": "mmap",
+                  "file": "mmap64.c",
+                  "line": 46
+                }
+              }
+            ],
+            "details": {
+              "address": "0x4A7E048",
+              "function": "__mmap64",
+              "file": "mmap64.c",
+              "line": 58
+            }
+          },
+          {
+            "nbytes": 8552448,
+            "children": [],
+            "details": null
+          }
+        ],
+        "details": null
+      }
+    },
+    {
+      "id": 59,
+      "time": 2695086080,
+      "mem_heap": 2423898112,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 60,
+      "time": 2695118848,
+      "mem_heap": 2423865344,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 61,
+      "time": 2697216000,
+      "mem_heap": 2421768192,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 62,
+      "time": 2697281536,
+      "mem_heap": 2421702656,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 63,
+      "time": 2698330112,
+      "mem_heap": 2420654080,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 64,
+      "time": 2698379264,
+      "mem_heap": 2420604928,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 65,
+      "time": 2698428416,
+      "mem_heap": 2420555776,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 66,
+      "time": 2698493952,
+      "mem_heap": 2420490240,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 67,
+      "time": 2698657792,
+      "mem_heap": 2420326400,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 68,
+      "time": 2698723328,
+      "mem_heap": 2420260864,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": {
+        "nbytes": 2420260864,
+        "children": [
+          {
+            "nbytes": 2411708416,
+            "children": [
+              {
+                "nbytes": 2411708416,
+                "children": [
+                  {
+                    "nbytes": 2147483648,
+                    "children": [
+                      {
+                        "nbytes": 1073741824,
+                        "children": [
+                          {
+                            "nbytes": 1073741824,
+                            "children": [
+                              {
+                                "nbytes": 1073741824,
+                                "children": [
+                                  {
+                                    "nbytes": 1073741824,
+                                    "children": [],
+                                    "details": {
+                                      "address": "0x402AA77",
+                                      "function": "(below main)",
+                                      "file": "dl-start.S",
+                                      "line": 46
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x4014103",
+                                  "function": "_dl_init",
+                                  "file": "dl-init.c",
+                                  "line": 121
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x4013FEB",
+                              "function": "call_init",
+                              "file": "dl-init.c",
+                              "line": 26
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x4013FEB",
+                          "function": "call_init",
+                          "file": "dl-init.c",
+                          "line": 74
+                        }
+                      },
+                      {
+                        "nbytes": 1073741824,
+                        "children": [
+                          {
+                            "nbytes": 1073741824,
+                            "children": [
+                              {
+                                "nbytes": 1073741824,
+                                "children": [
+                                  {
+                                    "nbytes": 1073741824,
+                                    "children": [
+                                      {
+                                        "nbytes": 1073741824,
+                                        "children": [
+                                          {
+                                            "nbytes": 1073741824,
+                                            "children": [
+                                              {
+                                                "nbytes": 1073741824,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 1073741824,
+                                                    "children": [],
+                                                    "details": {
+                                                      "address": "0x402AA77",
+                                                      "function": "(below main)",
+                                                      "file": "dl-start.S",
+                                                      "line": 46
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x4014103",
+                                                  "function": "_dl_init",
+                                                  "file": "dl-init.c",
+                                                  "line": 121
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x4013FEB",
+                                              "function": "call_init",
+                                              "file": "dl-init.c",
+                                              "line": 26
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4013FEB",
+                                          "function": "call_init",
+                                          "file": "dl-init.c",
+                                          "line": 74
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x49112C3",
+                                      "function": "initialize_env",
+                                      "file": "env.c",
+                                      "line": 2218
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x492753B",
+                                  "function": "gomp_init_num_threads",
+                                  "file": "proc.c",
+                                  "line": 91
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x4912857",
+                              "function": "gomp_malloc",
+                              "file": "alloc.c",
+                              "line": 38
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x48C25D3",
+                          "function": "malloc",
+                          "file": "ffmalloc.c",
+                          "line": 2335
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x48C19A3",
+                      "function": "initialize",
+                      "file": "ffmalloc.c",
+                      "line": 1482
+                    }
+                  },
+                  {
+                    "nbytes": 134217728,
+                    "children": [
+                      {
+                        "nbytes": 134217728,
+                        "children": [
+                          {
+                            "nbytes": 134217728,
+                            "children": [
+                              {
+                                "nbytes": 134217728,
+                                "children": [
+                                  {
+                                    "nbytes": 134217728,
+                                    "children": [
+                                      {
+                                        "nbytes": 134217728,
+                                        "children": [],
+                                        "details": {
+                                          "address": "0x410233",
+                                          "function": "main",
+                                          "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                          "line": null
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x48C2CBB",
+                                      "function": "realloc",
+                                      "file": "ffmalloc.c",
+                                      "line": 2488
+                                    }
+                                  },
+                                  {
+                                    "nbytes": 0,
+                                    "children": [],
+                                    "details": null
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x48C25DF",
+                                  "function": "malloc",
+                                  "file": "ffmalloc.c",
+                                  "line": 2374
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x48C0F5B",
+                              "function": "ffmalloc_jumbo",
+                              "file": "ffmalloc.c",
+                              "line": 1974
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x48C0F5B",
+                          "function": "create_jumbopool",
+                          "file": "ffmalloc.c",
+                          "line": 1372
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x48C0F5B",
+                      "function": "os_alloc_highwater",
+                      "file": "ffmalloc.c",
+                      "line": 685
+                    }
+                  },
+                  {
+                    "nbytes": 61440000,
+                    "children": [
+                      {
+                        "nbytes": 61440000,
+                        "children": [
+                          {
+                            "nbytes": 61440000,
+                            "children": [
+                              {
+                                "nbytes": 61440000,
+                                "children": [
+                                  {
+                                    "nbytes": 33554432,
+                                    "children": [
+                                      {
+                                        "nbytes": 33554432,
+                                        "children": [
+                                          {
+                                            "nbytes": 33554432,
+                                            "children": [
+                                              {
+                                                "nbytes": 33554432,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 33554432,
+                                                    "children": [
+                                                      {
+                                                        "nbytes": 33554432,
+                                                        "children": [
+                                                          {
+                                                            "nbytes": 33554432,
+                                                            "children": [
+                                                              {
+                                                                "nbytes": 33554432,
+                                                                "children": [],
+                                                                "details": {
+                                                                  "address": "0x402AA77",
+                                                                  "function": "(below main)",
+                                                                  "file": "dl-start.S",
+                                                                  "line": 46
+                                                                }
+                                                              }
+                                                            ],
+                                                            "details": {
+                                                              "address": "0x4014103",
+                                                              "function": "_dl_init",
+                                                              "file": "dl-init.c",
+                                                              "line": 121
+                                                            }
+                                                          }
+                                                        ],
+                                                        "details": {
+                                                          "address": "0x4013FEB",
+                                                          "function": "call_init",
+                                                          "file": "dl-init.c",
+                                                          "line": 26
+                                                        }
+                                                      }
+                                                    ],
+                                                    "details": {
+                                                      "address": "0x4013FEB",
+                                                      "function": "call_init",
+                                                      "file": "dl-init.c",
+                                                      "line": 74
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x49112C3",
+                                                  "function": "initialize_env",
+                                                  "file": "env.c",
+                                                  "line": 2218
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x492753B",
+                                              "function": "gomp_init_num_threads",
+                                              "file": "proc.c",
+                                              "line": 91
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4912857",
+                                          "function": "gomp_malloc",
+                                          "file": "alloc.c",
+                                          "line": 38
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x48C25D3",
+                                      "function": "malloc",
+                                      "file": "ffmalloc.c",
+                                      "line": 2335
+                                    }
+                                  },
+                                  {
+                                    "nbytes": 27885568,
+                                    "children": [
+                                      {
+                                        "nbytes": 27885568,
+                                        "children": [
+                                          {
+                                            "nbytes": 27885568,
+                                            "children": [
+                                              {
+                                                "nbytes": 27885568,
+                                                "children": [],
+                                                "details": {
+                                                  "address": "0x402AA77",
+                                                  "function": "(below main)",
+                                                  "file": "dl-start.S",
+                                                  "line": 46
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x4014103",
+                                              "function": "_dl_init",
+                                              "file": "dl-init.c",
+                                              "line": 121
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4013FEB",
+                                          "function": "call_init",
+                                          "file": "dl-init.c",
+                                          "line": 26
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x4013FEB",
+                                      "function": "call_init",
+                                      "file": "dl-init.c",
+                                      "line": 74
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x48C19D3",
+                                  "function": "initialize",
+                                  "file": "ffmalloc.c",
+                                  "line": 1505
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x48C14E3",
+                              "function": "create_arena",
+                              "file": "ffmalloc.c",
+                              "line": 1258
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x48C14E3",
+                          "function": "create_largepagepool",
+                          "file": "ffmalloc.c",
+                          "line": 1324
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x48C14E3",
+                      "function": "os_alloc_highwater",
+                      "file": "ffmalloc.c",
+                      "line": 685
+                    }
+                  },
+                  {
+                    "nbytes": 59179008,
+                    "children": [
+                      {
+                        "nbytes": 59179008,
+                        "children": [
+                          {
+                            "nbytes": 59179008,
+                            "children": [
+                              {
+                                "nbytes": 59179008,
+                                "children": [
+                                  {
+                                    "nbytes": 59179008,
+                                    "children": [],
+                                    "details": {
+                                      "address": "0x410287",
+                                      "function": "main",
+                                      "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                      "line": null
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x491D393",
+                                  "function": "GOMP_parallel_sections",
+                                  "file": "sections.c",
+                                  "line": 237
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x492525B",
+                              "function": "gomp_team_start",
+                              "file": "team.c",
+                              "line": 859
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x4A17F57",
+                          "function": "pthread_create@@GLIBC_2.34",
+                          "file": "pthread_create.c",
+                          "line": 660
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x4A17F57",
+                      "function": "allocate_stack",
+                      "file": "allocatestack.c",
+                      "line": 368
+                    }
+                  },
+                  {
+                    "nbytes": 9388032,
+                    "children": [],
+                    "details": null
+                  }
+                ],
+                "details": {
+                  "address": "0x4A7E048",
+                  "function": "mmap",
+                  "file": "mmap64.c",
+                  "line": 46
+                }
+              }
+            ],
+            "details": {
+              "address": "0x4A7E048",
+              "function": "__mmap64",
+              "file": "mmap64.c",
+              "line": 58
+            }
+          },
+          {
+            "nbytes": 8552448,
+            "children": [],
+            "details": null
+          }
+        ],
+        "details": null
+      }
+    },
+    {
+      "id": 69,
+      "time": 2698985472,
+      "mem_heap": 2419998720,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 70,
+      "time": 2703294464,
+      "mem_heap": 2424078336,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 71,
+      "time": 2703310848,
+      "mem_heap": 2424061952,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 72,
+      "time": 2703835136,
+      "mem_heap": 2423537664,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 73,
+      "time": 2704097280,
+      "mem_heap": 2423275520,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 74,
+      "time": 2704113664,
+      "mem_heap": 2423259136,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 75,
+      "time": 2709340160,
+      "mem_heap": 2426421248,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 76,
+      "time": 2709356544,
+      "mem_heap": 2426404864,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 77,
+      "time": 2709880832,
+      "mem_heap": 2425880576,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 78,
+      "time": 2709913600,
+      "mem_heap": 2425847808,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": {
+        "nbytes": 2425847808,
+        "children": [
+          {
+            "nbytes": 2417295360,
+            "children": [
+              {
+                "nbytes": 2417295360,
+                "children": [
+                  {
+                    "nbytes": 2147483648,
+                    "children": [
+                      {
+                        "nbytes": 1073741824,
+                        "children": [
+                          {
+                            "nbytes": 1073741824,
+                            "children": [
+                              {
+                                "nbytes": 1073741824,
+                                "children": [
+                                  {
+                                    "nbytes": 1073741824,
+                                    "children": [],
+                                    "details": {
+                                      "address": "0x402AA77",
+                                      "function": "(below main)",
+                                      "file": "dl-start.S",
+                                      "line": 46
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x4014103",
+                                  "function": "_dl_init",
+                                  "file": "dl-init.c",
+                                  "line": 121
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x4013FEB",
+                              "function": "call_init",
+                              "file": "dl-init.c",
+                              "line": 26
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x4013FEB",
+                          "function": "call_init",
+                          "file": "dl-init.c",
+                          "line": 74
+                        }
+                      },
+                      {
+                        "nbytes": 1073741824,
+                        "children": [
+                          {
+                            "nbytes": 1073741824,
+                            "children": [
+                              {
+                                "nbytes": 1073741824,
+                                "children": [
+                                  {
+                                    "nbytes": 1073741824,
+                                    "children": [
+                                      {
+                                        "nbytes": 1073741824,
+                                        "children": [
+                                          {
+                                            "nbytes": 1073741824,
+                                            "children": [
+                                              {
+                                                "nbytes": 1073741824,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 1073741824,
+                                                    "children": [],
+                                                    "details": {
+                                                      "address": "0x402AA77",
+                                                      "function": "(below main)",
+                                                      "file": "dl-start.S",
+                                                      "line": 46
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x4014103",
+                                                  "function": "_dl_init",
+                                                  "file": "dl-init.c",
+                                                  "line": 121
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x4013FEB",
+                                              "function": "call_init",
+                                              "file": "dl-init.c",
+                                              "line": 26
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4013FEB",
+                                          "function": "call_init",
+                                          "file": "dl-init.c",
+                                          "line": 74
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x49112C3",
+                                      "function": "initialize_env",
+                                      "file": "env.c",
+                                      "line": 2218
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x492753B",
+                                  "function": "gomp_init_num_threads",
+                                  "file": "proc.c",
+                                  "line": 91
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x4912857",
+                              "function": "gomp_malloc",
+                              "file": "alloc.c",
+                              "line": 38
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x48C25D3",
+                          "function": "malloc",
+                          "file": "ffmalloc.c",
+                          "line": 2335
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x48C19A3",
+                      "function": "initialize",
+                      "file": "ffmalloc.c",
+                      "line": 1482
+                    }
+                  },
+                  {
+                    "nbytes": 134217728,
+                    "children": [
+                      {
+                        "nbytes": 134217728,
+                        "children": [
+                          {
+                            "nbytes": 134217728,
+                            "children": [
+                              {
+                                "nbytes": 134217728,
+                                "children": [
+                                  {
+                                    "nbytes": 134217728,
+                                    "children": [
+                                      {
+                                        "nbytes": 134217728,
+                                        "children": [],
+                                        "details": {
+                                          "address": "0x410233",
+                                          "function": "main",
+                                          "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                          "line": null
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x48C2CBB",
+                                      "function": "realloc",
+                                      "file": "ffmalloc.c",
+                                      "line": 2488
+                                    }
+                                  },
+                                  {
+                                    "nbytes": 0,
+                                    "children": [],
+                                    "details": null
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x48C25DF",
+                                  "function": "malloc",
+                                  "file": "ffmalloc.c",
+                                  "line": 2374
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x48C0F5B",
+                              "function": "ffmalloc_jumbo",
+                              "file": "ffmalloc.c",
+                              "line": 1974
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x48C0F5B",
+                          "function": "create_jumbopool",
+                          "file": "ffmalloc.c",
+                          "line": 1372
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x48C0F5B",
+                      "function": "os_alloc_highwater",
+                      "file": "ffmalloc.c",
+                      "line": 685
+                    }
+                  },
+                  {
+                    "nbytes": 59703296,
+                    "children": [
+                      {
+                        "nbytes": 59703296,
+                        "children": [
+                          {
+                            "nbytes": 59703296,
+                            "children": [
+                              {
+                                "nbytes": 59703296,
+                                "children": [
+                                  {
+                                    "nbytes": 33554432,
+                                    "children": [
+                                      {
+                                        "nbytes": 33554432,
+                                        "children": [
+                                          {
+                                            "nbytes": 33554432,
+                                            "children": [
+                                              {
+                                                "nbytes": 33554432,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 33554432,
+                                                    "children": [
+                                                      {
+                                                        "nbytes": 33554432,
+                                                        "children": [
+                                                          {
+                                                            "nbytes": 33554432,
+                                                            "children": [
+                                                              {
+                                                                "nbytes": 33554432,
+                                                                "children": [],
+                                                                "details": {
+                                                                  "address": "0x402AA77",
+                                                                  "function": "(below main)",
+                                                                  "file": "dl-start.S",
+                                                                  "line": 46
+                                                                }
+                                                              }
+                                                            ],
+                                                            "details": {
+                                                              "address": "0x4014103",
+                                                              "function": "_dl_init",
+                                                              "file": "dl-init.c",
+                                                              "line": 121
+                                                            }
+                                                          }
+                                                        ],
+                                                        "details": {
+                                                          "address": "0x4013FEB",
+                                                          "function": "call_init",
+                                                          "file": "dl-init.c",
+                                                          "line": 26
+                                                        }
+                                                      }
+                                                    ],
+                                                    "details": {
+                                                      "address": "0x4013FEB",
+                                                      "function": "call_init",
+                                                      "file": "dl-init.c",
+                                                      "line": 74
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x49112C3",
+                                                  "function": "initialize_env",
+                                                  "file": "env.c",
+                                                  "line": 2218
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x492753B",
+                                              "function": "gomp_init_num_threads",
+                                              "file": "proc.c",
+                                              "line": 91
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4912857",
+                                          "function": "gomp_malloc",
+                                          "file": "alloc.c",
+                                          "line": 38
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x48C25D3",
+                                      "function": "malloc",
+                                      "file": "ffmalloc.c",
+                                      "line": 2335
+                                    }
+                                  },
+                                  {
+                                    "nbytes": 26148864,
+                                    "children": [
+                                      {
+                                        "nbytes": 26148864,
+                                        "children": [
+                                          {
+                                            "nbytes": 26148864,
+                                            "children": [
+                                              {
+                                                "nbytes": 26148864,
+                                                "children": [],
+                                                "details": {
+                                                  "address": "0x402AA77",
+                                                  "function": "(below main)",
+                                                  "file": "dl-start.S",
+                                                  "line": 46
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x4014103",
+                                              "function": "_dl_init",
+                                              "file": "dl-init.c",
+                                              "line": 121
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4013FEB",
+                                          "function": "call_init",
+                                          "file": "dl-init.c",
+                                          "line": 26
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x4013FEB",
+                                      "function": "call_init",
+                                      "file": "dl-init.c",
+                                      "line": 74
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x48C19D3",
+                                  "function": "initialize",
+                                  "file": "ffmalloc.c",
+                                  "line": 1505
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x48C14E3",
+                              "function": "create_arena",
+                              "file": "ffmalloc.c",
+                              "line": 1258
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x48C14E3",
+                          "function": "create_largepagepool",
+                          "file": "ffmalloc.c",
+                          "line": 1324
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x48C14E3",
+                      "function": "os_alloc_highwater",
+                      "file": "ffmalloc.c",
+                      "line": 685
+                    }
+                  },
+                  {
+                    "nbytes": 59179008,
+                    "children": [
+                      {
+                        "nbytes": 59179008,
+                        "children": [
+                          {
+                            "nbytes": 59179008,
+                            "children": [
+                              {
+                                "nbytes": 59179008,
+                                "children": [
+                                  {
+                                    "nbytes": 59179008,
+                                    "children": [],
+                                    "details": {
+                                      "address": "0x410287",
+                                      "function": "main",
+                                      "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                      "line": null
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x491D393",
+                                  "function": "GOMP_parallel_sections",
+                                  "file": "sections.c",
+                                  "line": 237
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x492525B",
+                              "function": "gomp_team_start",
+                              "file": "team.c",
+                              "line": 859
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x4A17F57",
+                          "function": "pthread_create@@GLIBC_2.34",
+                          "file": "pthread_create.c",
+                          "line": 660
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x4A17F57",
+                      "function": "allocate_stack",
+                      "file": "allocatestack.c",
+                      "line": 368
+                    }
+                  },
+                  {
+                    "nbytes": 16711680,
+                    "children": [],
+                    "details": null
+                  }
+                ],
+                "details": {
+                  "address": "0x4A7E048",
+                  "function": "mmap",
+                  "file": "mmap64.c",
+                  "line": 46
+                }
+              }
+            ],
+            "details": {
+              "address": "0x4A7E048",
+              "function": "__mmap64",
+              "file": "mmap64.c",
+              "line": 58
+            }
+          },
+          {
+            "nbytes": 8552448,
+            "children": [],
+            "details": null
+          }
+        ],
+        "details": null
+      }
+    },
+    {
+      "id": 79,
+      "time": 2712010752,
+      "mem_heap": 2423750656,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 80,
+      "time": 2712076288,
+      "mem_heap": 2423685120,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 81,
+      "time": 2713124864,
+      "mem_heap": 2422636544,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 82,
+      "time": 2713174016,
+      "mem_heap": 2422587392,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 83,
+      "time": 2713223168,
+      "mem_heap": 2422538240,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 84,
+      "time": 2713288704,
+      "mem_heap": 2422472704,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    }
+  ],
+  "detailed_snapshots_index": [
+    17,
+    27,
+    40,
+    58,
+    68,
+    78
+  ],
+  "desc": "--time-unit=B --pages-as-heap=yes",
+  "cmd": "./a.out 0",
+  "time_unit": "B",
+  "peak_snapshot_index": 40
+}

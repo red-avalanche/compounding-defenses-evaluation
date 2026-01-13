@@ -1,0 +1,2534 @@
+{
+  "snapshots": [
+    {
+      "id": 0,
+      "time": 16384,
+      "mem_heap": 16384,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 1,
+      "time": 409600,
+      "mem_heap": 376832,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 2,
+      "time": 753664,
+      "mem_heap": 720896,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 3,
+      "time": 1228800,
+      "mem_heap": 1064960,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 4,
+      "time": 1769472,
+      "mem_heap": 1605632,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 5,
+      "time": 2244608,
+      "mem_heap": 2080768,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 6,
+      "time": 2621440,
+      "mem_heap": 2326528,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 7,
+      "time": 4636672,
+      "mem_heap": 4341760,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 8,
+      "time": 6586368,
+      "mem_heap": 6291456,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 9,
+      "time": 6651904,
+      "mem_heap": 6225920,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 10,
+      "time": 7880704,
+      "mem_heap": 7454720,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 11,
+      "time": 8568832,
+      "mem_heap": 8011776,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 12,
+      "time": 9633792,
+      "mem_heap": 9076736,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 13,
+      "time": 10682368,
+      "mem_heap": 10125312,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 14,
+      "time": 12779520,
+      "mem_heap": 12222464,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 15,
+      "time": 16973824,
+      "mem_heap": 16416768,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 16,
+      "time": 25362432,
+      "mem_heap": 24805376,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 17,
+      "time": 42139648,
+      "mem_heap": 41582592,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 18,
+      "time": 75694080,
+      "mem_heap": 75137024,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 19,
+      "time": 142802944,
+      "mem_heap": 142245888,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": {
+        "nbytes": 142245888,
+        "children": [
+          {
+            "nbytes": 133169152,
+            "children": [
+              {
+                "nbytes": 133169152,
+                "children": [
+                  {
+                    "nbytes": 133169152,
+                    "children": [
+                      {
+                        "nbytes": 133169152,
+                        "children": [],
+                        "details": {
+                          "address": "0x410233",
+                          "function": "main",
+                          "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                          "line": null
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x49D9F03",
+                      "function": "realloc",
+                      "file": "malloc.c",
+                      "line": 3480
+                    }
+                  }
+                ],
+                "details": {
+                  "address": "0x49D9F03",
+                  "function": "mremap_chunk",
+                  "file": "malloc.c",
+                  "line": 3077
+                }
+              }
+            ],
+            "details": {
+              "address": "0x4A3346C",
+              "function": "mremap",
+              "file": "mremap.c",
+              "line": 49
+            }
+          },
+          {
+            "nbytes": 7487488,
+            "children": [
+              {
+                "nbytes": 7487488,
+                "children": [
+                  {
+                    "nbytes": 2703360,
+                    "children": [
+                      {
+                        "nbytes": 2703360,
+                        "children": [
+                          {
+                            "nbytes": 2703360,
+                            "children": [
+                              {
+                                "nbytes": 2703360,
+                                "children": [
+                                  {
+                                    "nbytes": 2424832,
+                                    "children": [
+                                      {
+                                        "nbytes": 2424832,
+                                        "children": [
+                                          {
+                                            "nbytes": 2424832,
+                                            "children": [
+                                              {
+                                                "nbytes": 2424832,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 2424832,
+                                                    "children": [
+                                                      {
+                                                        "nbytes": 2424832,
+                                                        "children": [
+                                                          {
+                                                            "nbytes": 2424832,
+                                                            "children": [
+                                                              {
+                                                                "nbytes": 2424832,
+                                                                "children": [],
+                                                                "details": {
+                                                                  "address": "0x402AA53",
+                                                                  "function": "(below main)",
+                                                                  "file": "dl-start.S",
+                                                                  "line": 30
+                                                                }
+                                                              }
+                                                            ],
+                                                            "details": {
+                                                              "address": "0x4026A7F",
+                                                              "function": "_dl_start",
+                                                              "file": "rtld.c",
+                                                              "line": 581
+                                                            }
+                                                          }
+                                                        ],
+                                                        "details": {
+                                                          "address": "0x4026A7F",
+                                                          "function": "_dl_start_final",
+                                                          "file": "rtld.c",
+                                                          "line": 494
+                                                        }
+                                                      }
+                                                    ],
+                                                    "details": {
+                                                      "address": "0x402555F",
+                                                      "function": "_dl_sysdep_start",
+                                                      "file": "dl-sysdep.c",
+                                                      "line": 141
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x40280DB",
+                                                  "function": "dl_main",
+                                                  "file": "rtld.c",
+                                                  "line": 1967
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x4011E73",
+                                              "function": "_dl_map_object_deps",
+                                              "file": "dl-deps.c",
+                                              "line": 232
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4010643",
+                                          "function": "_dl_catch_exception",
+                                          "file": "dl-catch.c",
+                                          "line": 237
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x40118FF",
+                                      "function": "openaux",
+                                      "file": "dl-deps.c",
+                                      "line": 64
+                                    }
+                                  },
+                                  {
+                                    "nbytes": 278528,
+                                    "children": [],
+                                    "details": null
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x4017383",
+                                  "function": "_dl_map_object",
+                                  "file": "dl-load.c",
+                                  "line": 2249
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x4016C13",
+                              "function": "_dl_map_object_from_fd",
+                              "file": "dl-load.c",
+                              "line": 1258
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x4016C13",
+                          "function": "_dl_map_segments",
+                          "file": "dl-map-segments.h",
+                          "line": 101
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x4016C13",
+                      "function": "_dl_map_segment",
+                      "file": "dl-map-segments.h",
+                      "line": 37
+                    }
+                  },
+                  {
+                    "nbytes": 2703360,
+                    "children": [
+                      {
+                        "nbytes": 2703360,
+                        "children": [
+                          {
+                            "nbytes": 2703360,
+                            "children": [
+                              {
+                                "nbytes": 2703360,
+                                "children": [
+                                  {
+                                    "nbytes": 2424832,
+                                    "children": [
+                                      {
+                                        "nbytes": 2424832,
+                                        "children": [
+                                          {
+                                            "nbytes": 2424832,
+                                            "children": [
+                                              {
+                                                "nbytes": 2424832,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 2424832,
+                                                    "children": [
+                                                      {
+                                                        "nbytes": 2424832,
+                                                        "children": [
+                                                          {
+                                                            "nbytes": 2424832,
+                                                            "children": [
+                                                              {
+                                                                "nbytes": 2424832,
+                                                                "children": [],
+                                                                "details": {
+                                                                  "address": "0x402AA53",
+                                                                  "function": "(below main)",
+                                                                  "file": "dl-start.S",
+                                                                  "line": 30
+                                                                }
+                                                              }
+                                                            ],
+                                                            "details": {
+                                                              "address": "0x4026A7F",
+                                                              "function": "_dl_start",
+                                                              "file": "rtld.c",
+                                                              "line": 581
+                                                            }
+                                                          }
+                                                        ],
+                                                        "details": {
+                                                          "address": "0x4026A7F",
+                                                          "function": "_dl_start_final",
+                                                          "file": "rtld.c",
+                                                          "line": 494
+                                                        }
+                                                      }
+                                                    ],
+                                                    "details": {
+                                                      "address": "0x402555F",
+                                                      "function": "_dl_sysdep_start",
+                                                      "file": "dl-sysdep.c",
+                                                      "line": 141
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x40280DB",
+                                                  "function": "dl_main",
+                                                  "file": "rtld.c",
+                                                  "line": 1967
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x4011E73",
+                                              "function": "_dl_map_object_deps",
+                                              "file": "dl-deps.c",
+                                              "line": 232
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4010643",
+                                          "function": "_dl_catch_exception",
+                                          "file": "dl-catch.c",
+                                          "line": 237
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x40118FF",
+                                      "function": "openaux",
+                                      "file": "dl-deps.c",
+                                      "line": 64
+                                    }
+                                  },
+                                  {
+                                    "nbytes": 278528,
+                                    "children": [],
+                                    "details": null
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x4017383",
+                                  "function": "_dl_map_object",
+                                  "file": "dl-load.c",
+                                  "line": 2249
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x4016C4F",
+                              "function": "_dl_map_object_from_fd",
+                              "file": "dl-load.c",
+                              "line": 1258
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x4016C4F",
+                          "function": "_dl_map_segments",
+                          "file": "dl-map-segments.h",
+                          "line": 101
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x4016C4F",
+                      "function": "_dl_map_segment",
+                      "file": "dl-map-segments.h",
+                      "line": 45
+                    }
+                  },
+                  {
+                    "nbytes": 2015232,
+                    "children": [
+                      {
+                        "nbytes": 2015232,
+                        "children": [
+                          {
+                            "nbytes": 2015232,
+                            "children": [
+                              {
+                                "nbytes": 1949696,
+                                "children": [
+                                  {
+                                    "nbytes": 1949696,
+                                    "children": [
+                                      {
+                                        "nbytes": 1949696,
+                                        "children": [
+                                          {
+                                            "nbytes": 1949696,
+                                            "children": [
+                                              {
+                                                "nbytes": 1949696,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 1949696,
+                                                    "children": [
+                                                      {
+                                                        "nbytes": 1949696,
+                                                        "children": [
+                                                          {
+                                                            "nbytes": 1949696,
+                                                            "children": [],
+                                                            "details": {
+                                                              "address": "0x402AA53",
+                                                              "function": "(below main)",
+                                                              "file": "dl-start.S",
+                                                              "line": 30
+                                                            }
+                                                          }
+                                                        ],
+                                                        "details": {
+                                                          "address": "0x4026A7F",
+                                                          "function": "_dl_start",
+                                                          "file": "rtld.c",
+                                                          "line": 581
+                                                        }
+                                                      }
+                                                    ],
+                                                    "details": {
+                                                      "address": "0x4026A7F",
+                                                      "function": "_dl_start_final",
+                                                      "file": "rtld.c",
+                                                      "line": 494
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x402555F",
+                                                  "function": "_dl_sysdep_start",
+                                                  "file": "dl-sysdep.c",
+                                                  "line": 141
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x40280DB",
+                                              "function": "dl_main",
+                                              "file": "rtld.c",
+                                              "line": 1967
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x4011E73",
+                                          "function": "_dl_map_object_deps",
+                                          "file": "dl-deps.c",
+                                          "line": 232
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x4010643",
+                                      "function": "_dl_catch_exception",
+                                      "file": "dl-catch.c",
+                                      "line": 237
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x40118FF",
+                                  "function": "openaux",
+                                  "file": "dl-deps.c",
+                                  "line": 64
+                                }
+                              },
+                              {
+                                "nbytes": 65536,
+                                "children": [],
+                                "details": null
+                              }
+                            ],
+                            "details": {
+                              "address": "0x4017383",
+                              "function": "_dl_map_object",
+                              "file": "dl-load.c",
+                              "line": 2249
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x40162D3",
+                          "function": "_dl_map_object_from_fd",
+                          "file": "dl-load.c",
+                          "line": 1258
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x40162D3",
+                      "function": "_dl_map_segments",
+                      "file": "dl-map-segments.h",
+                      "line": 139
+                    }
+                  },
+                  {
+                    "nbytes": 65536,
+                    "children": [],
+                    "details": null
+                  }
+                ],
+                "details": {
+                  "address": "0x402B768",
+                  "function": "mmap",
+                  "file": "mmap64.c",
+                  "line": 46
+                }
+              }
+            ],
+            "details": {
+              "address": "0x402B768",
+              "function": "__mmap64",
+              "file": "mmap64.c",
+              "line": 58
+            }
+          },
+          {
+            "nbytes": 1589248,
+            "children": [],
+            "details": null
+          }
+        ],
+        "details": null
+      }
+    },
+    {
+      "id": 20,
+      "time": 142819328,
+      "mem_heap": 142229504,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 21,
+      "time": 160481280,
+      "mem_heap": 141475840,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 22,
+      "time": 168935424,
+      "mem_heap": 149929984,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 23,
+      "time": 177389568,
+      "mem_heap": 158384128,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 24,
+      "time": 185843712,
+      "mem_heap": 166838272,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 25,
+      "time": 194297856,
+      "mem_heap": 175292416,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 26,
+      "time": 202752000,
+      "mem_heap": 183746560,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 27,
+      "time": 211206144,
+      "mem_heap": 192200704,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 28,
+      "time": 345423872,
+      "mem_heap": 326418432,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 29,
+      "time": 345440256,
+      "mem_heap": 326402048,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 30,
+      "time": 350994432,
+      "mem_heap": 320847872,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 31,
+      "time": 412680192,
+      "mem_heap": 259457024,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 32,
+      "time": 413270016,
+      "mem_heap": 259719168,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 33,
+      "time": 413810688,
+      "mem_heap": 259735552,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 34,
+      "time": 414089216,
+      "mem_heap": 259981312,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 35,
+      "time": 414515200,
+      "mem_heap": 260112384,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 36,
+      "time": 415580160,
+      "mem_heap": 260128768,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 37,
+      "time": 416104448,
+      "mem_heap": 260653056,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 38,
+      "time": 416366592,
+      "mem_heap": 260915200,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 39,
+      "time": 417415168,
+      "mem_heap": 261963776,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 40,
+      "time": 417431552,
+      "mem_heap": 261947392,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 41,
+      "time": 418496512,
+      "mem_heap": 261963776,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": {
+        "nbytes": 261963776,
+        "children": [
+          {
+            "nbytes": 127352832,
+            "children": [
+              {
+                "nbytes": 127352832,
+                "children": [
+                  {
+                    "nbytes": 67108864,
+                    "children": [
+                      {
+                        "nbytes": 67108864,
+                        "children": [
+                          {
+                            "nbytes": 67108864,
+                            "children": [
+                              {
+                                "nbytes": 67108864,
+                                "children": [
+                                  {
+                                    "nbytes": 67108864,
+                                    "children": [
+                                      {
+                                        "nbytes": 67108864,
+                                        "children": [
+                                          {
+                                            "nbytes": 67108864,
+                                            "children": [
+                                              {
+                                                "nbytes": 67108864,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 67108864,
+                                                    "children": [
+                                                      {
+                                                        "nbytes": 67108864,
+                                                        "children": [
+                                                          {
+                                                            "nbytes": 67108864,
+                                                            "children": [
+                                                              {
+                                                                "nbytes": 67108864,
+                                                                "children": [],
+                                                                "details": {
+                                                                  "address": "0x4A328DB",
+                                                                  "function": "thread_start",
+                                                                  "file": "clone.S",
+                                                                  "line": 79
+                                                                }
+                                                              }
+                                                            ],
+                                                            "details": {
+                                                              "address": "0x49C75C7",
+                                                              "function": "start_thread",
+                                                              "file": "pthread_create.c",
+                                                              "line": 448
+                                                            }
+                                                          }
+                                                        ],
+                                                        "details": {
+                                                          "address": "0x48D4DDF",
+                                                          "function": "gomp_thread_start",
+                                                          "file": "team.c",
+                                                          "line": 129
+                                                        }
+                                                      }
+                                                    ],
+                                                    "details": {
+                                                      "address": "0x410CB3",
+                                                      "function": "main._omp_fn.0",
+                                                      "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                                      "line": null
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x4104BB",
+                                                  "function": "generate_Count_For_Oligonucleotide",
+                                                  "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                                  "line": null
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x49DA7DB",
+                                              "function": "calloc",
+                                              "file": "malloc.c",
+                                              "line": 3720
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x49DA7DB",
+                                          "function": "tcache_init",
+                                          "file": "malloc.c",
+                                          "line": 3248
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x49D8773",
+                                      "function": "tcache_init.part.0",
+                                      "file": "malloc.c",
+                                      "line": 3251
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x49D8773",
+                                  "function": "arena_get2",
+                                  "file": "arena.c",
+                                  "line": 825
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x49D5FCF",
+                              "function": "arena_get2.part.0",
+                              "file": "arena.c",
+                              "line": 857
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x49D5FCF",
+                          "function": "_int_new_arena",
+                          "file": "arena.c",
+                          "line": 638
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x49D5BD7",
+                      "function": "alloc_new_heap",
+                      "file": "arena.c",
+                      "line": 414
+                    }
+                  },
+                  {
+                    "nbytes": 59179008,
+                    "children": [
+                      {
+                        "nbytes": 59179008,
+                        "children": [
+                          {
+                            "nbytes": 59179008,
+                            "children": [
+                              {
+                                "nbytes": 59179008,
+                                "children": [
+                                  {
+                                    "nbytes": 59179008,
+                                    "children": [],
+                                    "details": {
+                                      "address": "0x410287",
+                                      "function": "main",
+                                      "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                      "line": null
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x48CD393",
+                                  "function": "GOMP_parallel_sections",
+                                  "file": "sections.c",
+                                  "line": 237
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x48D525B",
+                              "function": "gomp_team_start",
+                              "file": "team.c",
+                              "line": 859
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x49C7F57",
+                          "function": "pthread_create@@GLIBC_2.34",
+                          "file": "pthread_create.c",
+                          "line": 660
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x49C7F57",
+                      "function": "allocate_stack",
+                      "file": "allocatestack.c",
+                      "line": 368
+                    }
+                  },
+                  {
+                    "nbytes": 1064960,
+                    "children": [],
+                    "details": null
+                  }
+                ],
+                "details": {
+                  "address": "0x4A2E048",
+                  "function": "mmap",
+                  "file": "mmap64.c",
+                  "line": 46
+                }
+              }
+            ],
+            "details": {
+              "address": "0x4A2E048",
+              "function": "__mmap64",
+              "file": "mmap64.c",
+              "line": 58
+            }
+          },
+          {
+            "nbytes": 126599168,
+            "children": [
+              {
+                "nbytes": 126599168,
+                "children": [
+                  {
+                    "nbytes": 126599168,
+                    "children": [
+                      {
+                        "nbytes": 123944960,
+                        "children": [],
+                        "details": {
+                          "address": "0x410233",
+                          "function": "main",
+                          "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                          "line": null
+                        }
+                      },
+                      {
+                        "nbytes": 2654208,
+                        "children": [],
+                        "details": null
+                      }
+                    ],
+                    "details": {
+                      "address": "0x49D9F03",
+                      "function": "realloc",
+                      "file": "malloc.c",
+                      "line": 3480
+                    }
+                  }
+                ],
+                "details": {
+                  "address": "0x49D9F03",
+                  "function": "mremap_chunk",
+                  "file": "malloc.c",
+                  "line": 3077
+                }
+              }
+            ],
+            "details": {
+              "address": "0x4A3346C",
+              "function": "mremap",
+              "file": "mremap.c",
+              "line": 49
+            }
+          },
+          {
+            "nbytes": 7487488,
+            "children": [
+              {
+                "nbytes": 7487488,
+                "children": [
+                  {
+                    "nbytes": 2703360,
+                    "children": [
+                      {
+                        "nbytes": 2703360,
+                        "children": [
+                          {
+                            "nbytes": 2703360,
+                            "children": [
+                              {
+                                "nbytes": 2703360,
+                                "children": [
+                                  {
+                                    "nbytes": 2703360,
+                                    "children": [],
+                                    "details": null
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x4017383",
+                                  "function": "_dl_map_object",
+                                  "file": "dl-load.c",
+                                  "line": 2249
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x4016C13",
+                              "function": "_dl_map_object_from_fd",
+                              "file": "dl-load.c",
+                              "line": 1258
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x4016C13",
+                          "function": "_dl_map_segments",
+                          "file": "dl-map-segments.h",
+                          "line": 101
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x4016C13",
+                      "function": "_dl_map_segment",
+                      "file": "dl-map-segments.h",
+                      "line": 37
+                    }
+                  },
+                  {
+                    "nbytes": 2703360,
+                    "children": [
+                      {
+                        "nbytes": 2703360,
+                        "children": [
+                          {
+                            "nbytes": 2703360,
+                            "children": [
+                              {
+                                "nbytes": 2703360,
+                                "children": [
+                                  {
+                                    "nbytes": 2703360,
+                                    "children": [],
+                                    "details": null
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x4017383",
+                                  "function": "_dl_map_object",
+                                  "file": "dl-load.c",
+                                  "line": 2249
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x4016C4F",
+                              "function": "_dl_map_object_from_fd",
+                              "file": "dl-load.c",
+                              "line": 1258
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x4016C4F",
+                          "function": "_dl_map_segments",
+                          "file": "dl-map-segments.h",
+                          "line": 101
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x4016C4F",
+                      "function": "_dl_map_segment",
+                      "file": "dl-map-segments.h",
+                      "line": 45
+                    }
+                  },
+                  {
+                    "nbytes": 2080768,
+                    "children": [],
+                    "details": null
+                  }
+                ],
+                "details": {
+                  "address": "0x402B768",
+                  "function": "mmap",
+                  "file": "mmap64.c",
+                  "line": 46
+                }
+              }
+            ],
+            "details": {
+              "address": "0x402B768",
+              "function": "__mmap64",
+              "file": "mmap64.c",
+              "line": 58
+            }
+          },
+          {
+            "nbytes": 524288,
+            "children": [],
+            "details": null
+          }
+        ],
+        "details": null
+      }
+    },
+    {
+      "id": 42,
+      "time": 419020800,
+      "mem_heap": 262488064,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 43,
+      "time": 553238528,
+      "mem_heap": 396705792,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 44,
+      "time": 553238528,
+      "mem_heap": 396705792,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": {
+        "nbytes": 396705792,
+        "children": [
+          {
+            "nbytes": 261570560,
+            "children": [
+              {
+                "nbytes": 261570560,
+                "children": [
+                  {
+                    "nbytes": 201326592,
+                    "children": [
+                      {
+                        "nbytes": 201326592,
+                        "children": [
+                          {
+                            "nbytes": 201326592,
+                            "children": [
+                              {
+                                "nbytes": 201326592,
+                                "children": [
+                                  {
+                                    "nbytes": 201326592,
+                                    "children": [
+                                      {
+                                        "nbytes": 201326592,
+                                        "children": [
+                                          {
+                                            "nbytes": 201326592,
+                                            "children": [
+                                              {
+                                                "nbytes": 201326592,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 134217728,
+                                                    "children": [
+                                                      {
+                                                        "nbytes": 134217728,
+                                                        "children": [
+                                                          {
+                                                            "nbytes": 134217728,
+                                                            "children": [
+                                                              {
+                                                                "nbytes": 134217728,
+                                                                "children": [],
+                                                                "details": {
+                                                                  "address": "0x4A328DB",
+                                                                  "function": "thread_start",
+                                                                  "file": "clone.S",
+                                                                  "line": 79
+                                                                }
+                                                              }
+                                                            ],
+                                                            "details": {
+                                                              "address": "0x49C75C7",
+                                                              "function": "start_thread",
+                                                              "file": "pthread_create.c",
+                                                              "line": 448
+                                                            }
+                                                          }
+                                                        ],
+                                                        "details": {
+                                                          "address": "0x48D4DDF",
+                                                          "function": "gomp_thread_start",
+                                                          "file": "team.c",
+                                                          "line": 129
+                                                        }
+                                                      }
+                                                    ],
+                                                    "details": {
+                                                      "address": "0x410D83",
+                                                      "function": "main._omp_fn.0",
+                                                      "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                                      "line": null
+                                                    }
+                                                  },
+                                                  {
+                                                    "nbytes": 67108864,
+                                                    "children": [
+                                                      {
+                                                        "nbytes": 67108864,
+                                                        "children": [
+                                                          {
+                                                            "nbytes": 67108864,
+                                                            "children": [
+                                                              {
+                                                                "nbytes": 67108864,
+                                                                "children": [],
+                                                                "details": {
+                                                                  "address": "0x4A328DB",
+                                                                  "function": "thread_start",
+                                                                  "file": "clone.S",
+                                                                  "line": 79
+                                                                }
+                                                              }
+                                                            ],
+                                                            "details": {
+                                                              "address": "0x49C75C7",
+                                                              "function": "start_thread",
+                                                              "file": "pthread_create.c",
+                                                              "line": 448
+                                                            }
+                                                          }
+                                                        ],
+                                                        "details": {
+                                                          "address": "0x48D4DDF",
+                                                          "function": "gomp_thread_start",
+                                                          "file": "team.c",
+                                                          "line": 129
+                                                        }
+                                                      }
+                                                    ],
+                                                    "details": {
+                                                      "address": "0x410CB3",
+                                                      "function": "main._omp_fn.0",
+                                                      "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                                      "line": null
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x4104BB",
+                                                  "function": "generate_Count_For_Oligonucleotide",
+                                                  "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                                  "line": null
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x49DA7DB",
+                                              "function": "calloc",
+                                              "file": "malloc.c",
+                                              "line": 3720
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x49DA7DB",
+                                          "function": "tcache_init",
+                                          "file": "malloc.c",
+                                          "line": 3248
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x49D8773",
+                                      "function": "tcache_init.part.0",
+                                      "file": "malloc.c",
+                                      "line": 3251
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x49D8773",
+                                  "function": "arena_get2",
+                                  "file": "arena.c",
+                                  "line": 825
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x49D5FCF",
+                              "function": "arena_get2.part.0",
+                              "file": "arena.c",
+                              "line": 857
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x49D5FCF",
+                          "function": "_int_new_arena",
+                          "file": "arena.c",
+                          "line": 638
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x49D5BD7",
+                      "function": "alloc_new_heap",
+                      "file": "arena.c",
+                      "line": 414
+                    }
+                  },
+                  {
+                    "nbytes": 59179008,
+                    "children": [
+                      {
+                        "nbytes": 59179008,
+                        "children": [
+                          {
+                            "nbytes": 59179008,
+                            "children": [
+                              {
+                                "nbytes": 59179008,
+                                "children": [
+                                  {
+                                    "nbytes": 59179008,
+                                    "children": [],
+                                    "details": {
+                                      "address": "0x410287",
+                                      "function": "main",
+                                      "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                      "line": null
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x48CD393",
+                                  "function": "GOMP_parallel_sections",
+                                  "file": "sections.c",
+                                  "line": 237
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x48D525B",
+                              "function": "gomp_team_start",
+                              "file": "team.c",
+                              "line": 859
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x49C7F57",
+                          "function": "pthread_create@@GLIBC_2.34",
+                          "file": "pthread_create.c",
+                          "line": 660
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x49C7F57",
+                      "function": "allocate_stack",
+                      "file": "allocatestack.c",
+                      "line": 368
+                    }
+                  },
+                  {
+                    "nbytes": 1064960,
+                    "children": [],
+                    "details": null
+                  }
+                ],
+                "details": {
+                  "address": "0x4A2E048",
+                  "function": "mmap",
+                  "file": "mmap64.c",
+                  "line": 46
+                }
+              }
+            ],
+            "details": {
+              "address": "0x4A2E048",
+              "function": "__mmap64",
+              "file": "mmap64.c",
+              "line": 58
+            }
+          },
+          {
+            "nbytes": 127123456,
+            "children": [
+              {
+                "nbytes": 127123456,
+                "children": [
+                  {
+                    "nbytes": 127123456,
+                    "children": [
+                      {
+                        "nbytes": 123944960,
+                        "children": [],
+                        "details": {
+                          "address": "0x410233",
+                          "function": "main",
+                          "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                          "line": null
+                        }
+                      },
+                      {
+                        "nbytes": 3178496,
+                        "children": [],
+                        "details": null
+                      }
+                    ],
+                    "details": {
+                      "address": "0x49D9F03",
+                      "function": "realloc",
+                      "file": "malloc.c",
+                      "line": 3480
+                    }
+                  }
+                ],
+                "details": {
+                  "address": "0x49D9F03",
+                  "function": "mremap_chunk",
+                  "file": "malloc.c",
+                  "line": 3077
+                }
+              }
+            ],
+            "details": {
+              "address": "0x4A3346C",
+              "function": "mremap",
+              "file": "mremap.c",
+              "line": 49
+            }
+          },
+          {
+            "nbytes": 7487488,
+            "children": [
+              {
+                "nbytes": 7487488,
+                "children": [
+                  {
+                    "nbytes": 7487488,
+                    "children": [],
+                    "details": null
+                  }
+                ],
+                "details": {
+                  "address": "0x402B768",
+                  "function": "mmap",
+                  "file": "mmap64.c",
+                  "line": 46
+                }
+              }
+            ],
+            "details": {
+              "address": "0x402B768",
+              "function": "__mmap64",
+              "file": "mmap64.c",
+              "line": 58
+            }
+          },
+          {
+            "nbytes": 524288,
+            "children": [],
+            "details": null
+          }
+        ],
+        "details": null
+      }
+    },
+    {
+      "id": 45,
+      "time": 553254912,
+      "mem_heap": 396689408,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 46,
+      "time": 620494848,
+      "mem_heap": 329744384,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 47,
+      "time": 621084672,
+      "mem_heap": 330006528,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 48,
+      "time": 621625344,
+      "mem_heap": 330022912,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 49,
+      "time": 622313472,
+      "mem_heap": 330416128,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 50,
+      "time": 622329856,
+      "mem_heap": 330399744,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 51,
+      "time": 623394816,
+      "mem_heap": 330416128,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 52,
+      "time": 623919104,
+      "mem_heap": 330940416,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 53,
+      "time": 624181248,
+      "mem_heap": 331202560,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 54,
+      "time": 624197632,
+      "mem_heap": 331186176,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 55,
+      "time": 626311168,
+      "mem_heap": 331202560,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 56,
+      "time": 627359744,
+      "mem_heap": 332251136,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 57,
+      "time": 627376128,
+      "mem_heap": 332234752,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": {
+        "nbytes": 332234752,
+        "children": [
+          {
+            "nbytes": 194461696,
+            "children": [
+              {
+                "nbytes": 194461696,
+                "children": [
+                  {
+                    "nbytes": 134217728,
+                    "children": [
+                      {
+                        "nbytes": 134217728,
+                        "children": [
+                          {
+                            "nbytes": 134217728,
+                            "children": [
+                              {
+                                "nbytes": 134217728,
+                                "children": [
+                                  {
+                                    "nbytes": 134217728,
+                                    "children": [
+                                      {
+                                        "nbytes": 134217728,
+                                        "children": [
+                                          {
+                                            "nbytes": 134217728,
+                                            "children": [
+                                              {
+                                                "nbytes": 134217728,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 67108864,
+                                                    "children": [
+                                                      {
+                                                        "nbytes": 67108864,
+                                                        "children": [
+                                                          {
+                                                            "nbytes": 67108864,
+                                                            "children": [
+                                                              {
+                                                                "nbytes": 67108864,
+                                                                "children": [],
+                                                                "details": {
+                                                                  "address": "0x4A328DB",
+                                                                  "function": "thread_start",
+                                                                  "file": "clone.S",
+                                                                  "line": 79
+                                                                }
+                                                              }
+                                                            ],
+                                                            "details": {
+                                                              "address": "0x49C75C7",
+                                                              "function": "start_thread",
+                                                              "file": "pthread_create.c",
+                                                              "line": 448
+                                                            }
+                                                          }
+                                                        ],
+                                                        "details": {
+                                                          "address": "0x48D4DDF",
+                                                          "function": "gomp_thread_start",
+                                                          "file": "team.c",
+                                                          "line": 129
+                                                        }
+                                                      }
+                                                    ],
+                                                    "details": {
+                                                      "address": "0x410CB3",
+                                                      "function": "main._omp_fn.0",
+                                                      "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                                      "line": null
+                                                    }
+                                                  },
+                                                  {
+                                                    "nbytes": 67108864,
+                                                    "children": [
+                                                      {
+                                                        "nbytes": 67108864,
+                                                        "children": [
+                                                          {
+                                                            "nbytes": 67108864,
+                                                            "children": [
+                                                              {
+                                                                "nbytes": 67108864,
+                                                                "children": [],
+                                                                "details": {
+                                                                  "address": "0x4A328DB",
+                                                                  "function": "thread_start",
+                                                                  "file": "clone.S",
+                                                                  "line": 79
+                                                                }
+                                                              }
+                                                            ],
+                                                            "details": {
+                                                              "address": "0x49C75C7",
+                                                              "function": "start_thread",
+                                                              "file": "pthread_create.c",
+                                                              "line": 448
+                                                            }
+                                                          }
+                                                        ],
+                                                        "details": {
+                                                          "address": "0x48D4DDF",
+                                                          "function": "gomp_thread_start",
+                                                          "file": "team.c",
+                                                          "line": 129
+                                                        }
+                                                      }
+                                                    ],
+                                                    "details": {
+                                                      "address": "0x410D83",
+                                                      "function": "main._omp_fn.0",
+                                                      "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                                      "line": null
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x4104BB",
+                                                  "function": "generate_Count_For_Oligonucleotide",
+                                                  "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                                  "line": null
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x49DA7DB",
+                                              "function": "calloc",
+                                              "file": "malloc.c",
+                                              "line": 3720
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x49DA7DB",
+                                          "function": "tcache_init",
+                                          "file": "malloc.c",
+                                          "line": 3248
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x49D8773",
+                                      "function": "tcache_init.part.0",
+                                      "file": "malloc.c",
+                                      "line": 3251
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x49D8773",
+                                  "function": "arena_get2",
+                                  "file": "arena.c",
+                                  "line": 825
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x49D5FCF",
+                              "function": "arena_get2.part.0",
+                              "file": "arena.c",
+                              "line": 857
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x49D5FCF",
+                          "function": "_int_new_arena",
+                          "file": "arena.c",
+                          "line": 638
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x49D5BD7",
+                      "function": "alloc_new_heap",
+                      "file": "arena.c",
+                      "line": 414
+                    }
+                  },
+                  {
+                    "nbytes": 59179008,
+                    "children": [
+                      {
+                        "nbytes": 59179008,
+                        "children": [
+                          {
+                            "nbytes": 59179008,
+                            "children": [
+                              {
+                                "nbytes": 59179008,
+                                "children": [
+                                  {
+                                    "nbytes": 59179008,
+                                    "children": [],
+                                    "details": {
+                                      "address": "0x410287",
+                                      "function": "main",
+                                      "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                      "line": null
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x48CD393",
+                                  "function": "GOMP_parallel_sections",
+                                  "file": "sections.c",
+                                  "line": 237
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x48D525B",
+                              "function": "gomp_team_start",
+                              "file": "team.c",
+                              "line": 859
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x49C7F57",
+                          "function": "pthread_create@@GLIBC_2.34",
+                          "file": "pthread_create.c",
+                          "line": 660
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x49C7F57",
+                      "function": "allocate_stack",
+                      "file": "allocatestack.c",
+                      "line": 368
+                    }
+                  },
+                  {
+                    "nbytes": 1064960,
+                    "children": [],
+                    "details": null
+                  }
+                ],
+                "details": {
+                  "address": "0x4A2E048",
+                  "function": "mmap",
+                  "file": "mmap64.c",
+                  "line": 46
+                }
+              }
+            ],
+            "details": {
+              "address": "0x4A2E048",
+              "function": "__mmap64",
+              "file": "mmap64.c",
+              "line": 58
+            }
+          },
+          {
+            "nbytes": 129761280,
+            "children": [
+              {
+                "nbytes": 129761280,
+                "children": [
+                  {
+                    "nbytes": 129761280,
+                    "children": [
+                      {
+                        "nbytes": 123944960,
+                        "children": [],
+                        "details": {
+                          "address": "0x410233",
+                          "function": "main",
+                          "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                          "line": null
+                        }
+                      },
+                      {
+                        "nbytes": 4227072,
+                        "children": [
+                          {
+                            "nbytes": 4227072,
+                            "children": [],
+                            "details": null
+                          }
+                        ],
+                        "details": {
+                          "address": "0x410BB7",
+                          "function": "generate_Count_For_Oligonucleotide",
+                          "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                          "line": null
+                        }
+                      },
+                      {
+                        "nbytes": 1589248,
+                        "children": [],
+                        "details": null
+                      }
+                    ],
+                    "details": {
+                      "address": "0x49D9F03",
+                      "function": "realloc",
+                      "file": "malloc.c",
+                      "line": 3480
+                    }
+                  }
+                ],
+                "details": {
+                  "address": "0x49D9F03",
+                  "function": "mremap_chunk",
+                  "file": "malloc.c",
+                  "line": 3077
+                }
+              }
+            ],
+            "details": {
+              "address": "0x4A3346C",
+              "function": "mremap",
+              "file": "mremap.c",
+              "line": 49
+            }
+          },
+          {
+            "nbytes": 7487488,
+            "children": [
+              {
+                "nbytes": 7487488,
+                "children": [
+                  {
+                    "nbytes": 7487488,
+                    "children": [],
+                    "details": null
+                  }
+                ],
+                "details": {
+                  "address": "0x402B768",
+                  "function": "mmap",
+                  "file": "mmap64.c",
+                  "line": 46
+                }
+              }
+            ],
+            "details": {
+              "address": "0x402B768",
+              "function": "__mmap64",
+              "file": "mmap64.c",
+              "line": 58
+            }
+          },
+          {
+            "nbytes": 524288,
+            "children": [],
+            "details": null
+          }
+        ],
+        "details": null
+      }
+    },
+    {
+      "id": 58,
+      "time": 628441088,
+      "mem_heap": 332251136,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 59,
+      "time": 628965376,
+      "mem_heap": 332775424,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 60,
+      "time": 696074240,
+      "mem_heap": 399884288,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 61,
+      "time": 696090624,
+      "mem_heap": 399867904,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 62,
+      "time": 897400832,
+      "mem_heap": 466993152,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 63,
+      "time": 897400832,
+      "mem_heap": 466993152,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": {
+        "nbytes": 466993152,
+        "children": [
+          {
+            "nbytes": 328679424,
+            "children": [
+              {
+                "nbytes": 328679424,
+                "children": [
+                  {
+                    "nbytes": 268435456,
+                    "children": [
+                      {
+                        "nbytes": 268435456,
+                        "children": [
+                          {
+                            "nbytes": 268435456,
+                            "children": [
+                              {
+                                "nbytes": 268435456,
+                                "children": [
+                                  {
+                                    "nbytes": 268435456,
+                                    "children": [
+                                      {
+                                        "nbytes": 268435456,
+                                        "children": [
+                                          {
+                                            "nbytes": 268435456,
+                                            "children": [
+                                              {
+                                                "nbytes": 268435456,
+                                                "children": [
+                                                  {
+                                                    "nbytes": 134217728,
+                                                    "children": [
+                                                      {
+                                                        "nbytes": 134217728,
+                                                        "children": [
+                                                          {
+                                                            "nbytes": 134217728,
+                                                            "children": [
+                                                              {
+                                                                "nbytes": 134217728,
+                                                                "children": [],
+                                                                "details": {
+                                                                  "address": "0x4A328DB",
+                                                                  "function": "thread_start",
+                                                                  "file": "clone.S",
+                                                                  "line": 79
+                                                                }
+                                                              }
+                                                            ],
+                                                            "details": {
+                                                              "address": "0x49C75C7",
+                                                              "function": "start_thread",
+                                                              "file": "pthread_create.c",
+                                                              "line": 448
+                                                            }
+                                                          }
+                                                        ],
+                                                        "details": {
+                                                          "address": "0x48D4DDF",
+                                                          "function": "gomp_thread_start",
+                                                          "file": "team.c",
+                                                          "line": 129
+                                                        }
+                                                      }
+                                                    ],
+                                                    "details": {
+                                                      "address": "0x410D5F",
+                                                      "function": "main._omp_fn.0",
+                                                      "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                                      "line": null
+                                                    }
+                                                  },
+                                                  {
+                                                    "nbytes": 67108864,
+                                                    "children": [
+                                                      {
+                                                        "nbytes": 67108864,
+                                                        "children": [
+                                                          {
+                                                            "nbytes": 67108864,
+                                                            "children": [
+                                                              {
+                                                                "nbytes": 67108864,
+                                                                "children": [],
+                                                                "details": {
+                                                                  "address": "0x4A328DB",
+                                                                  "function": "thread_start",
+                                                                  "file": "clone.S",
+                                                                  "line": 79
+                                                                }
+                                                              }
+                                                            ],
+                                                            "details": {
+                                                              "address": "0x49C75C7",
+                                                              "function": "start_thread",
+                                                              "file": "pthread_create.c",
+                                                              "line": 448
+                                                            }
+                                                          }
+                                                        ],
+                                                        "details": {
+                                                          "address": "0x48D4DDF",
+                                                          "function": "gomp_thread_start",
+                                                          "file": "team.c",
+                                                          "line": 129
+                                                        }
+                                                      }
+                                                    ],
+                                                    "details": {
+                                                      "address": "0x410CB3",
+                                                      "function": "main._omp_fn.0",
+                                                      "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                                      "line": null
+                                                    }
+                                                  },
+                                                  {
+                                                    "nbytes": 67108864,
+                                                    "children": [
+                                                      {
+                                                        "nbytes": 67108864,
+                                                        "children": [
+                                                          {
+                                                            "nbytes": 67108864,
+                                                            "children": [
+                                                              {
+                                                                "nbytes": 67108864,
+                                                                "children": [],
+                                                                "details": {
+                                                                  "address": "0x4A328DB",
+                                                                  "function": "thread_start",
+                                                                  "file": "clone.S",
+                                                                  "line": 79
+                                                                }
+                                                              }
+                                                            ],
+                                                            "details": {
+                                                              "address": "0x49C75C7",
+                                                              "function": "start_thread",
+                                                              "file": "pthread_create.c",
+                                                              "line": 448
+                                                            }
+                                                          }
+                                                        ],
+                                                        "details": {
+                                                          "address": "0x48D4DDF",
+                                                          "function": "gomp_thread_start",
+                                                          "file": "team.c",
+                                                          "line": 129
+                                                        }
+                                                      }
+                                                    ],
+                                                    "details": {
+                                                      "address": "0x410D83",
+                                                      "function": "main._omp_fn.0",
+                                                      "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                                      "line": null
+                                                    }
+                                                  }
+                                                ],
+                                                "details": {
+                                                  "address": "0x4104BB",
+                                                  "function": "generate_Count_For_Oligonucleotide",
+                                                  "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                                  "line": null
+                                                }
+                                              }
+                                            ],
+                                            "details": {
+                                              "address": "0x49DA7DB",
+                                              "function": "calloc",
+                                              "file": "malloc.c",
+                                              "line": 3720
+                                            }
+                                          }
+                                        ],
+                                        "details": {
+                                          "address": "0x49DA7DB",
+                                          "function": "tcache_init",
+                                          "file": "malloc.c",
+                                          "line": 3248
+                                        }
+                                      }
+                                    ],
+                                    "details": {
+                                      "address": "0x49D8773",
+                                      "function": "tcache_init.part.0",
+                                      "file": "malloc.c",
+                                      "line": 3251
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x49D8773",
+                                  "function": "arena_get2",
+                                  "file": "arena.c",
+                                  "line": 825
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x49D5FCF",
+                              "function": "arena_get2.part.0",
+                              "file": "arena.c",
+                              "line": 857
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x49D5FCF",
+                          "function": "_int_new_arena",
+                          "file": "arena.c",
+                          "line": 638
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x49D5BD7",
+                      "function": "alloc_new_heap",
+                      "file": "arena.c",
+                      "line": 414
+                    }
+                  },
+                  {
+                    "nbytes": 59179008,
+                    "children": [
+                      {
+                        "nbytes": 59179008,
+                        "children": [
+                          {
+                            "nbytes": 59179008,
+                            "children": [
+                              {
+                                "nbytes": 59179008,
+                                "children": [
+                                  {
+                                    "nbytes": 59179008,
+                                    "children": [],
+                                    "details": {
+                                      "address": "0x410287",
+                                      "function": "main",
+                                      "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                                      "line": null
+                                    }
+                                  }
+                                ],
+                                "details": {
+                                  "address": "0x48CD393",
+                                  "function": "GOMP_parallel_sections",
+                                  "file": "sections.c",
+                                  "line": 237
+                                }
+                              }
+                            ],
+                            "details": {
+                              "address": "0x48D525B",
+                              "function": "gomp_team_start",
+                              "file": "team.c",
+                              "line": 859
+                            }
+                          }
+                        ],
+                        "details": {
+                          "address": "0x49C7F57",
+                          "function": "pthread_create@@GLIBC_2.34",
+                          "file": "pthread_create.c",
+                          "line": 660
+                        }
+                      }
+                    ],
+                    "details": {
+                      "address": "0x49C7F57",
+                      "function": "allocate_stack",
+                      "file": "allocatestack.c",
+                      "line": 368
+                    }
+                  },
+                  {
+                    "nbytes": 1064960,
+                    "children": [],
+                    "details": null
+                  }
+                ],
+                "details": {
+                  "address": "0x4A2E048",
+                  "function": "mmap",
+                  "file": "mmap64.c",
+                  "line": 46
+                }
+              }
+            ],
+            "details": {
+              "address": "0x4A2E048",
+              "function": "__mmap64",
+              "file": "mmap64.c",
+              "line": 58
+            }
+          },
+          {
+            "nbytes": 130301952,
+            "children": [
+              {
+                "nbytes": 130301952,
+                "children": [
+                  {
+                    "nbytes": 130301952,
+                    "children": [
+                      {
+                        "nbytes": 123944960,
+                        "children": [],
+                        "details": {
+                          "address": "0x410233",
+                          "function": "main",
+                          "file": "/home/csloaner/benchmark-games/knucleotide/c/a.out",
+                          "line": null
+                        }
+                      },
+                      {
+                        "nbytes": 6356992,
+                        "children": [],
+                        "details": null
+                      }
+                    ],
+                    "details": {
+                      "address": "0x49D9F03",
+                      "function": "realloc",
+                      "file": "malloc.c",
+                      "line": 3480
+                    }
+                  }
+                ],
+                "details": {
+                  "address": "0x49D9F03",
+                  "function": "mremap_chunk",
+                  "file": "malloc.c",
+                  "line": 3077
+                }
+              }
+            ],
+            "details": {
+              "address": "0x4A3346C",
+              "function": "mremap",
+              "file": "mremap.c",
+              "line": 49
+            }
+          },
+          {
+            "nbytes": 7487488,
+            "children": [
+              {
+                "nbytes": 7487488,
+                "children": [
+                  {
+                    "nbytes": 7487488,
+                    "children": [],
+                    "details": null
+                  }
+                ],
+                "details": {
+                  "address": "0x402B768",
+                  "function": "mmap",
+                  "file": "mmap64.c",
+                  "line": 46
+                }
+              }
+            ],
+            "details": {
+              "address": "0x402B768",
+              "function": "__mmap64",
+              "file": "mmap64.c",
+              "line": 58
+            }
+          },
+          {
+            "nbytes": 524288,
+            "children": [],
+            "details": null
+          }
+        ],
+        "details": null
+      }
+    },
+    {
+      "id": 64,
+      "time": 897417216,
+      "mem_heap": 466976768,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 65,
+      "time": 962412544,
+      "mem_heap": 401981440,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 66,
+      "time": 964526080,
+      "mem_heap": 399867904,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 67,
+      "time": 966639616,
+      "mem_heap": 397754368,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 68,
+      "time": 967704576,
+      "mem_heap": 396689408,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 69,
+      "time": 969818112,
+      "mem_heap": 394575872,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    },
+    {
+      "id": 70,
+      "time": 970883072,
+      "mem_heap": 393510912,
+      "mem_heap_extra": 0,
+      "mem_stack": 0,
+      "heap_tree": null
+    }
+  ],
+  "detailed_snapshots_index": [
+    19,
+    41,
+    44,
+    57,
+    63
+  ],
+  "desc": "--time-unit=B --pages-as-heap=yes",
+  "cmd": "./a.out 0",
+  "time_unit": "B",
+  "peak_snapshot_index": 63
+}

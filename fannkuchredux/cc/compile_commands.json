@@ -1,0 +1,11 @@
+[
+  { "directory": "/home/csloaner/benchmark-games/fannkuchredux/cc",
+    "arguments": ["/usr/bin/clang","-xc","-I/usr/include/c++/14/aarch64-redhat-linux","-pipe","-O3","-fomit-frame-pointer","fannkuchredux.gcc","-o","a.out"],
+    "file": "fannkuchredux.gcc" },
+  { "directory": "/home/csloaner/benchmark-games/fannkuchredux/cc",
+    "arguments": ["/usr/bin/clang","-xc","-I/usr/include/c++/14/aarch64-redhat-linux","-pipe","-O3","-fomit-frame-pointer","-pthread","fannkuchredux.gcc-2.gcc","-o","a.out"],
+    "file": "fannkuchredux.gcc-2.gcc" },
+  { "directory": "/home/csloaner/benchmark-games/fannkuchredux/cc",
+    "arguments": ["/usr/bin/clang","-xc","-I/usr/include/c++/14/aarch64-redhat-linux","-pipe","-O3","-fomit-frame-pointer","fannkuchredux.gcc-3.gcc","-o","a.out"],
+    "file": "fannkuchredux.gcc-3.gcc" },
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "directory": "/home/csloaner/benchmark-games/pidigits/cc",
+    "arguments": [
+      "/usr/bin/clang",
+      "-xc",
+      "-I/usr/include/c++/14/aarch64-redhat-linux",
+      "-pipe",
+      "-Wall",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-lgmp",
+      "pidigits.gcc",
+      "-o",
+      "a.out"
+    ],
+    "file": "pidigits.gcc"
+  },
+  {
+    "directory": "/home/csloaner/benchmark-games/pidigits/cc",
+    "arguments": [
+      "/usr/bin/clang",
+      "-xc",
+      "-I/usr/include/c++/14/aarch64-redhat-linux",
+      "-pipe",
+      "-Wall",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-lgmp",
+      "pidigits.gcc-2.gcc",
+      "-o",
+      "a.out"
+    ],
+    "file": "pidigits.gcc-2.gcc"
+  }
+]

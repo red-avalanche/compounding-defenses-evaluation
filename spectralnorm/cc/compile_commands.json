@@ -1,0 +1,39 @@
+[
+  {
+    "directory": "/home/csloaner/benchmark-games/spectralnorm/cc",
+    "arguments": [
+      "/usr/bin/clang",
+      "-xc",
+      "-I/usr/include/c++/14/aarch64-redhat-linux",
+      "-pipe",
+      "-Wall",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-fopenmp",
+      "-lm",
+      "spectralnorm.gcc-3.gcc",
+      "-o",
+      "a.out"
+    ],
+    "file": "spectralnorm.gcc-3.gcc"
+  },
+  {
+    "directory": "/home/csloaner/benchmark-games/spectralnorm/cc",
+    "arguments": [
+      "/usr/bin/clang",
+      "-xc",
+      "-I/usr/lib/clang/18/include",
+      "-I/usr/include/c++/14/aarch64-redhat-linux",
+      "-pipe",
+      "-Wall",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-fopenmp",
+      "-lm",
+      "spectralnorm.gcc-4.gcc",
+      "-o",
+      "a.out"
+    ],
+    "file": "spectralnorm.gcc-4.gcc"
+  }
+]

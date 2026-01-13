@@ -1,0 +1,7 @@
+[package]
+name = "binarytrees"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+typed-arena = "2.0.2"

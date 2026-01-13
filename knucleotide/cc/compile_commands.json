@@ -1,0 +1,21 @@
+[
+  {
+    "directory": "/home/csloaner/benchmark-games/knucleotide/cc",
+    "arguments": [
+      "/usr/bin/clang",
+      "-xc",
+      "-I/usr/include/c++/14/aarch64-redhat-linux",
+      "-I/usr/include/petsc64/petsc/private/khash",
+      "-pipe",
+      "-Wall",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-march=native",
+      "-fopenmp",
+      "knucleotide.gcc",
+      "-o",
+      "a.out"
+    ],
+    "file": "binarytrees.gcc"
+  }
+]

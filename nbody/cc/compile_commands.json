@@ -1,0 +1,87 @@
+[
+  {
+    "directory": "/home/csloaner/benchmark-games/nbody/cc",
+    "arguments": [
+      "/usr/bin/clang",
+      "-xc",
+      "-I/usr/include/c++/14/aarch64-redhat-linux",
+      "-pipe",
+      "-Wall",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-lm",
+      "nbody.gcc-1.c",
+      "-o",
+      "a.out"
+    ],
+    "file": "nbody.gcc-1.c"
+  },
+  {
+    "directory": "/home/csloaner/benchmark-games/nbody/cc",
+    "arguments": [
+      "/usr/bin/clang",
+      "-xc",
+      "-I/usr/include/c++/14/aarch64-redhat-linux",
+      "-pipe",
+      "-Wall",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-lm",
+      "nbody.gcc-2.c",
+      "-o",
+      "a.out"
+    ],
+    "file": "nbody.gcc-2.c"
+  },
+  {
+    "directory": "/home/csloaner/benchmark-games/nbody/cc",
+    "arguments": [
+      "/usr/bin/clang",
+      "-xc",
+      "-I/usr/include/c++/14/aarch64-redhat-linux",
+      "-pipe",
+      "-Wall",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-lm",
+      "nbody.gcc-3.c",
+      "-o",
+      "a.out"
+    ],
+    "file": "nbody.gcc-3.c"
+  },
+  {
+    "directory": "/home/csloaner/benchmark-games/nbody/cc",
+    "arguments": [
+      "/usr/bin/clang",
+      "-xc",
+      "-I/usr/include/c++/14/aarch64-redhat-linux",
+      "-pipe",
+      "-Wall",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-lm",
+      "nbody.gcc-6.c",
+      "-o",
+      "a.out"
+    ],
+    "file": "nbody.gcc-6.c"
+  },
+  {
+    "directory": "/home/csloaner/benchmark-games/nbody/cc",
+    "arguments": [
+      "/usr/bin/clang",
+      "-xc",
+      "-I/usr/include/c++/14/aarch64-redhat-linux",
+      "-pipe",
+      "-Wall",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-lm",
+      "nbody.gcc-7.c",
+      "-o",
+      "a.out"
+    ],
+    "file": "nbody.gcc-7.c"
+  }
+]

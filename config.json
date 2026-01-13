@@ -1,0 +1,747 @@
+{
+  "benchmarks": {
+    "binarytrees": {
+      "input": 21,
+      "hyperfine": [
+        "--shell=none"
+      ],
+      "rust": [
+        "binarytrees.rust.d",
+        "binarytrees.rust-2.rust.d",
+        "binarytrees.rust-3.rust.d",
+        "binarytrees.rust-4.rust.d",
+        "binarytrees.rust-5.rust.d"
+      ],
+      "go": [
+        "binarytrees.go",
+        "binarytrees.go-2.go",
+        "binarytrees.go-3.go",
+        "binarytrees.go-5.go",
+        "binarytrees.go-6.go",
+        "binarytrees.go-7.go"
+      ],
+      "c": {
+        "binarytrees.gcc": [
+          "-O3",
+          "-fomit-frame-pointer",
+          "-funroll-loops",
+          "-march=native",
+          "-lm"
+        ],
+        "binarytrees.gcc-2.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-fopenmp",
+          "-I/usr/include/apr-1",
+          "-lapr-1"
+        ],
+        "binarytrees.gcc-3.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-fopenmp",
+          "-D_FILE_OFFSET_BITS=64",
+          "-I/usr/include/apr-1",
+          "-lapr-1",
+          "-lgomp",
+          "-lm"
+        ],
+        "binarytrees.gcc-5.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-pthread"
+        ]
+      },
+      "cc": {
+        "binarytrees.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-funroll-loops",
+          "-lm",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ],
+        "binarytrees.cc-5.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-pthread",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ]
+      }
+    },
+    "fannkuchredux": {
+      "input": 12,
+      "hyperfine": [
+        "--shell=none"
+      ],
+      "rust": [
+        "fannkuchredux.rust-2.rust.d",
+        "fannkuchredux.rust-4.rust.d",
+        "fannkuchredux.rust-5.rust.d"
+      ],
+      "go": [
+        "fannkuchredux.go",
+        "fannkuchredux.go-2.go",
+        "fannkuchredux.go-3.go",
+        "fannkuchredux.go-8.go"
+      ],
+      "c": {
+        "fannkuchredux.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native"
+        ],
+        "fannkuchredux.gcc-2.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-pthread"
+        ],
+        "fannkuchredux.gcc-3.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native"
+        ],
+        "fannkuchredux.gcc-5.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-fopenmp"
+        ]
+      },
+      "cc": {
+        "fannkuchredux.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ],
+        "fannkuchredux.gcc-2.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-pthread",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ],
+        "fannkuchredux.gcc-3.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ]
+      }
+    },
+    "fasta": {
+      "input": 25000000,
+      "hyperfine": [
+        "--shell=none"
+      ],
+      "rust": [
+        "fasta.rust.d",
+        "fasta.rust-2.rust.d",
+        "fasta.rust-3.rust.d",
+        "fasta.rust-4.rust.d",
+        "fasta.rust-5.rust.d",
+        "fasta.rust-6.rust.d",
+        "fasta.rust-7.rust.d",
+        "fasta.rust-8.rust.d"
+      ],
+      "go": [
+        "fasta.go-2.go",
+        "fasta.go-3.go",
+        "fasta.go-8.go"
+      ],
+      "c": {
+        "fasta.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native"
+        ],
+        "fasta.gcc-2.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-fopenmp"
+        ],
+        "fasta.gcc-5.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native"
+        ],
+        "fasta.gcc-6.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-fopenmp"
+        ],
+        "fasta.gcc-7.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native"
+        ],
+        "fasta.gcc-8.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native"
+        ],
+        "fasta.gcc-9.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native"
+        ]
+      },
+      "cc": {
+        "fasta.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ],
+        "fasta.gcc-5.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ],
+        "fasta.gcc-7.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ],
+        "fasta.gcc-8.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ],
+        "fasta.gcc-9.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ]
+      }
+    },
+    "knucleotide": {
+      "input": "0 < TESTPATH/knucleotide-input25000000.txt",
+      "hyperfine": [
+        "--shell=/usr/bin/bash"
+      ],
+      "rust": [
+        "knucleotide.rust.d",
+        "knucleotide.rust-2.rust.d",
+        "knucleotide.rust-6.rust.d",
+        "knucleotide.rust-8.rust.d"
+      ],
+      "go": [
+        "knucleotide.go-3.go",
+        "knucleotide.go-4.go",
+        "knucleotide.go-6.go",
+        "knucleotide.go-7.go"
+      ],
+      "c": {
+        "knucleotide.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-fopenmp"
+        ]
+      },
+      "cc": {}
+    },
+    "mandelbrot": {
+      "input": 16000,
+      "hyperfine": [
+        "--shell=none"
+      ],
+      "rust": [
+        "mandelbrot.rust.d"
+      ],
+      "go": [
+        "mandelbrot.go",
+        "mandelbrot.go-2.go",
+        "mandelbrot.go-3.go",
+        "mandelbrot.go-4.go",
+        "mandelbrot.go-6.go",
+        "mandelbrot.go-8.go"
+      ],
+      "c": {
+        "mandelbrot.gcc-2.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native"
+        ],
+        "mandelbrot.gcc-5.gcc": [
+          "-O3",
+          "-march=native",
+          "-fopenmp"
+        ],
+        "mandelbrot.gcc-9.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-fopenmp"
+        ]
+      },
+      "cc": {
+        "mandelbrot.gcc-2.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ]
+      }
+    },
+    "nbody": {
+      "input": 50000000,
+      "hyperfine": [
+        "--shell=none"
+      ],
+      "rust": [
+        "nbody.rust-1.rust.d",
+        "nbody.rust-2.rust.d",
+        "nbody.rust-3.rust.d",
+        "nbody.rust-4.rust.d",
+        "nbody.rust-6.rust.d",
+        "nbody.rust-8.rust.d"
+      ],
+      "go": [
+        "nbody.go",
+        "nbody.go-2.go",
+        "nbody.go-3.go",
+        "nbody.go-8.go"
+      ],
+      "c": {
+        "nbody.gcc-1.c": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-lm"
+        ],
+        "nbody.gcc-2.c": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-lm"
+        ],
+        "nbody.gcc-3.c": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-lm"
+        ],
+        "nbody.gcc-6.c": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-lm"
+        ],
+        "nbody.gcc-7.c": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-lm"
+        ]
+      },
+      "cc": {
+        "nbody.gcc-1.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-lm",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ],
+        "nbody.gcc-2.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-lm",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ],
+        "nbody.gcc-3.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-lm",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ],
+        "nbody.gcc-6.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-lm",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ],
+        "nbody.gcc-7.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-lm",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ]
+      }
+    },
+    "pidigits": {
+      "input": 10000,
+      "hyperfine": [
+        "--shell=none"
+      ],
+      "rust": [
+        "pidigits.rust-2.rust.d",
+        "pidigits.rust-3.rust.d",
+        "pidigits.rust-4.rust.d"
+      ],
+      "go": [
+        "pidigits.go",
+        "pidigits.go-2.go",
+        "pidigits.go-3.go",
+        "pidigits.go-4.go",
+        "pidigits.go-7.go",
+        "pidigits.go-8.go"
+      ],
+      "c": {
+        "pidigits.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-lgmp"
+        ],
+        "pidigits.gcc-2.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-lgmp"
+        ]
+      },
+      "cc": {
+        "pidigits.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-lgmp",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ],
+        "pidigits.gcc-2.cc": [
+          "--gcc-toolchain=\"/usr/lib/gcc/aarch64-redhat-linux/14\"",
+          "-B/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-xc",
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-lgmp",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ]
+      }
+    },
+    "regexredux": {
+      "input": "0 < TESTPATH/regexredux-input5000000.txt",
+      "hyperfine": [
+        "--shell=/usr/bin/bash"
+      ],
+      "rust": [
+        "regexredux.rust.d",
+        "regexredux.rust-2.rust.d",
+        "regexredux.rust-3.rust.d",
+        "regexredux.rust-4.rust.d",
+        "regexredux.rust-5.rust.d",
+        "regexredux.rust-6.rust.d"
+      ],
+      "go": [
+        "regexredux.go",
+        "regexredux.go-3.go",
+        "regexredux.go-4.go"
+      ],
+      "c": {
+        "regexredux.gcc-2.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-lpcre"
+        ],
+        "regexredux.gcc-3.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-fopenmp",
+          "-lpcre"
+        ],
+        "regexredux.gcc-4.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-fopenmp",
+          "-lpcre"
+        ],
+        "regexredux.gcc-5.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-fopenmp",
+          "-lpcre2-8"
+        ]
+      },
+      "cc": {
+        "regexredux.gcc-2.cc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-lpcre",
+          "-L/usr/lib/gcc/aarch64-redhat-linux/14"
+        ]
+      }
+    },
+    "spectralnorm": {
+      "input": 5500,
+      "hyperfine": [
+        "--shell=none"
+      ],
+      "rust": [
+        "spectralnorm.rust-4.rust.d",
+        "spectralnorm.rust-5.rust.d"
+      ],
+      "go": [
+        "spectralnorm.go",
+        "spectralnorm.go-2.go",
+        "spectralnorm.go-4.go"
+      ],
+      "c": {
+        "spectralnorm.gcc-3.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-fopenmp",
+          "-lm"
+        ],
+        "spectralnorm.gcc-4.gcc": [
+          "-pipe",
+          "-Wall",
+          "-O3",
+          "-fomit-frame-pointer",
+          "-march=native",
+          "-fopenmp",
+          "-lm"
+        ]
+      },
+      "cc": {}
+    }
+  },
+  "mods": {
+    "compiler": [
+      "/usr/bin/gcc",
+      "/usr/bin/clang-18"
+    ],
+    "flags": {
+      "openssf": [
+        [
+          "-U_FORTIFY_SOURCE",
+          "-D_FORTIFY_SOURCE=3",
+          "-D_GLIBCXX_ASSERTIONS",
+          "-fstrict-flex-arrays=3",
+          "-fstack-clash-protection",
+          "-fstack-protector-strong",
+          "-Wl,-z,nodlopen",
+          "-Wl,-z,noexecstack",
+          "-Wl,-z,relro",
+          "-Wl,-z,now",
+          "-Wl,--as-needed",
+          "-Wl,--no-copy-dt-needed-entries",
+          "-fPIE",
+          "-pie"
+        ],
+        [
+          "-U_FORTIFY_SOURCE",
+          "-D_FORTIFY_SOURCE=3",
+          "-D_GLIBCXX_ASSERTIONS",
+          "-fstrict-flex-arrays=3",
+          "-fstack-clash-protection",
+          "-fstack-protector-strong",
+          "-Wl,-z,nodlopen",
+          "-Wl,-z,noexecstack",
+          "-Wl,-z,relro",
+          "-Wl,-z,now",
+          "-Wl,--as-needed",
+          "-Wl,--no-copy-dt-needed-entries",
+          "-fPIE",
+          "-pie",
+          "-fno-delete-null-pointer-checks",
+          "-fno-strict-overflow",
+          "-fno-strict-aliasing",
+          "-ftrivial-auto-var-init=zero"
+        ]
+      ],
+      "sanitize": [
+        [
+	  "-L/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-fsanitize=address",
+          "-fsanitize-recover=all",
+	  "-static-libasan"
+        ],
+        [
+	  "-L/usr/lib/gcc/aarch64-redhat-linux/14",
+          "-fsanitize=hwaddress",
+          "-fsanitize-recover=all"
+        ],
+        [
+          "-fsanitize=memtag",
+          "-march=armv8.5-a+memtag",
+          "-fsanitize-recover=all"
+        ]
+      ],
+      "malloc-single": [
+        [
+          "-L/usr/local/lib/ffmalloc",
+          "-l:libffmallocnpst.so",
+	  "-Wl,-rpath=/usr/local/lib/ffmalloc"
+        ],
+        [
+          "-L/usr/local/lib/markus-allocator/lib",
+          "-I /usr/local/lib/markus-allocator/include",
+          "-l:libgc.so",
+          "-l:libgccpp.so",
+          "-Wl,-rpath-link,/usr/lib64"
+        ]
+      ],
+      "malloc-multi": [
+        [
+          "-L/usr/local/lib/ffmalloc",
+          "-l:libffmallocnpmt.so",
+	  "-Wl,-rpath=/usr/local/lib/ffmalloc"
+        ],
+        [
+          "-L/usr/local/lib/markus-allocator/lib",
+          "-I /usr/local/lib/markus-allocator/include",
+          "-l:libgc.so",
+          "-l:libgccpp.so",
+          "-Wl,-rpath-link,/usr/lib64"
+        ]
+      ]
+    }
+  }
+}

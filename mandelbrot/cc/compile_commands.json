@@ -1,0 +1,49 @@
+[
+  {
+    "directory": "/home/csloaner/benchmark-games/mandelbrot/cc",
+    "arguments": [
+      "/usr/bin/clang",
+      "-xc",
+      "-I/usr/include/c++/14/aarch64-redhat-linux",
+      "-pipe",
+      "-Wall",
+      "-O3",
+      "-fomit-frame-pointer",
+      "mandelbrot.gcc-2.gcc",
+      "-o",
+      "a.out"
+    ],
+    "file": "mandelbrot.gcc-2.gcc"
+  },
+  {
+    "directory": "/home/csloaner/benchmark-games/mandelbrot/cc",
+    "arguments": [
+      "/usr/bin/clang",
+      "-xc",
+      "-I/usr/include/c++/14/aarch64-redhat-linux",
+      "-O3",
+      "-fopenmp",
+      "mandelbrot.gcc-5.gcc",
+      "-o",
+      "a.out"
+    ],
+    "file": "mandelbrot.gcc-5.gcc"
+  },
+  {
+    "directory": "/home/csloaner/benchmark-games/mandelbrot/cc",
+    "arguments": [
+      "/usr/bin/clang",
+      "-xc",
+      "-I/usr/include/c++/14/aarch64-redhat-linux",
+      "-pipe",
+      "-Wall",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-fopenmp",
+      "mandelbrot.gcc-9.gcc",
+      "-o",
+      "a.out"
+    ],
+    "file": "mandelbrot.gcc-9.gcc"
+  }
+]
